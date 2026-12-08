@@ -1,0 +1,29 @@
+# ninja log v7
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/libflutter_linux_gtk.so	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_engine.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_method_call.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_method_response.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_value.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/fl_view.h	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/linux/flutter/ephemeral/flutter_linux/flutter_linux.h	4e30bfdf51626d87
+1	15492	1796735188137288042	flutter/_phony_	4e30bfdf51626d87
+1	15492	1796735188137288042	/home/foster/Documents/App Development/RouteMandu/build/linux/x64/release/flutter/_phony_	4e30bfdf51626d87
+15493	16052	1796735203634491581	runner/CMakeFiles/routemandu.dir/__/flutter/generated_plugin_registrant.cc.o	4e10673b9ec107e3
+15492	16092	1796735203633543157	runner/CMakeFiles/routemandu.dir/main.cc.o	d1f5921402aa1d18
+15492	16141	1796735203634192284	runner/CMakeFiles/routemandu.dir/my_application.cc.o	741efad2dd8ce45b
+16141	16278	1796735204277955401	intermediates_do_not_run/routemandu	e3b62d0039a8dba9
+16278	16302	1796735204419578228	CMakeFiles/install.util	748cd0be7a1d177e
