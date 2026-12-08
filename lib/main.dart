@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'data/kathmandu_routes.dart';
+
 void main() {
   runApp(const RouteManduApp());
 }
@@ -105,8 +107,52 @@ class _HomePageState extends State<HomePage> {
   }
 }
 
-class RouteHome extends StatelessWidget {
+class RouteHome extends StatefulWidget {
   const RouteHome({super.key});
+
+  @override
+  State<RouteHome> createState() => _RouteHomeState();
+}
+
+class _RouteHomeState extends State<RouteHome> {
+  final _originController = TextEditingController(text: 'My location');
+  final _destinationController = TextEditingController();
+  List<KathmanduRoute> _matches = const [];
+  bool _searched = false;
+
+  @override
+  void dispose() {
+    _originController.dispose();
+    _destinationController.dispose();
+    super.dispose();
+  }
+
+  void _findRoutes() {
+    final destination = _destinationController.text.trim();
+    final origin = _originController.text == 'My location'
+        ? ''
+        : _originController.text.trim();
+
+    setState(() {
+      _searched = true;
+      if (destination.isEmpty) {
+        _matches = const [];
+      } else if (origin.isEmpty) {
+        _matches = kathmanduPublicRoutes
+            .where(
+              (route) => route.stops.any(
+                (stop) =>
+                    stop.toLowerCase().contains(destination.toLowerCase()),
+              ),
+            )
+            .toList();
+      } else {
+        _matches = kathmanduPublicRoutes
+            .where((route) => route.serves(origin, destination))
+            .toList();
+      }
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -120,7 +166,15 @@ class RouteHome extends StatelessWidget {
           style: Theme.of(context).textTheme.headlineMedium,
         ),
         const SizedBox(height: 18),
-        const JourneyCard(),
+        JourneyCard(
+          originController: _originController,
+          destinationController: _destinationController,
+          onFindRoutes: _findRoutes,
+        ),
+        if (_searched) ...[
+          const SizedBox(height: 18),
+          RouteResults(matches: _matches),
+        ],
         const SizedBox(height: 18),
         const StatusCard(),
         const SizedBox(height: 24),
@@ -221,7 +275,16 @@ class AppHeader extends StatelessWidget {
 }
 
 class JourneyCard extends StatelessWidget {
-  const JourneyCard({super.key});
+  const JourneyCard({
+    required this.originController,
+    required this.destinationController,
+    required this.onFindRoutes,
+    super.key,
+  });
+
+  final TextEditingController originController;
+  final TextEditingController destinationController;
+  final VoidCallback onFindRoutes;
 
   @override
   Widget build(BuildContext context) {
@@ -241,11 +304,11 @@ class JourneyCard extends StatelessWidget {
       ),
       child: Column(
         children: [
-          const LocationField(
+          LocationField(
+            controller: originController,
             icon: Icons.my_location_rounded,
-            iconColor: Color(0xFF2474FF),
+            iconColor: const Color(0xFF2474FF),
             label: 'Starting point',
-            value: 'My location',
           ),
           const Padding(
             padding: EdgeInsets.only(left: 15),
@@ -263,11 +326,11 @@ class JourneyCard extends StatelessWidget {
               ),
             ),
           ),
-          const LocationField(
+          LocationField(
+            controller: destinationController,
             icon: Icons.location_on_rounded,
-            iconColor: Color(0xFFE04F67),
+            iconColor: const Color(0xFFE04F67),
             label: 'Destination',
-            value: 'Choose a station',
           ),
           const SizedBox(height: 14),
           SizedBox(
@@ -280,7 +343,7 @@ class JourneyCard extends StatelessWidget {
                 ),
                 backgroundColor: const Color(0xFF2474FF),
               ),
-              onPressed: () {},
+              onPressed: onFindRoutes,
               icon: const Icon(Icons.search_rounded),
               label: const Text(
                 'Find routes',
@@ -296,17 +359,17 @@ class JourneyCard extends StatelessWidget {
 
 class LocationField extends StatelessWidget {
   const LocationField({
+    required this.controller,
     required this.icon,
     required this.iconColor,
     required this.label,
-    required this.value,
     super.key,
   });
 
+  final TextEditingController controller;
   final IconData icon;
   final Color iconColor;
   final String label;
-  final String value;
 
   @override
   Widget build(BuildContext context) {
@@ -333,8 +396,14 @@ class LocationField extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 2),
-                Text(
-                  value,
+                TextField(
+                  controller: controller,
+                  decoration: const InputDecoration(
+                    isDense: true,
+                    border: InputBorder.none,
+                    contentPadding: EdgeInsets.zero,
+                    hintText: 'Choose a stop',
+                  ),
                   style: const TextStyle(
                     color: Color(0xFF102A56),
                     fontSize: 15,
@@ -347,6 +416,111 @@ class LocationField extends StatelessWidget {
           const Icon(Icons.chevron_right_rounded, color: Color(0xFFABB4C3)),
         ],
       ),
+    );
+  }
+}
+
+class RouteResults extends StatelessWidget {
+  const RouteResults({required this.matches, super.key});
+
+  final List<KathmanduRoute> matches;
+
+  @override
+  Widget build(BuildContext context) {
+    if (matches.isEmpty) {
+      return Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: const Color(0xFFE8EDF5)),
+        ),
+        child: const Text(
+          'No listed route matches that search yet.',
+          style: TextStyle(
+            color: Color(0xFF748198),
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      );
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          '${matches.length} route${matches.length == 1 ? '' : 's'} found',
+          style: Theme.of(context).textTheme.titleLarge,
+        ),
+        const SizedBox(height: 10),
+        ...matches.map(
+          (route) => Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Container(
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(color: const Color(0xFFE8EDF5)),
+              ),
+              child: Row(
+                children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(
+                      color: route.mode == PublicTransportMode.tempo
+                          ? const Color(0xFFFCECF0)
+                          : const Color(0xFFEAF1FF),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Icon(
+                      route.mode == PublicTransportMode.tempo
+                          ? Icons.electric_rickshaw_rounded
+                          : Icons.directions_bus_rounded,
+                      color: route.mode == PublicTransportMode.tempo
+                          ? const Color(0xFFE04F67)
+                          : const Color(0xFF2474FF),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          route.name,
+                          style: const TextStyle(
+                            color: Color(0xFF102A56),
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 3),
+                        Text(
+                          '${route.modeLabel}  •  NPR ${route.approximateFareNpr}  •  ${route.approximateDuration}',
+                          style: const TextStyle(
+                            color: Color(0xFF748198),
+                            fontSize: 12,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        const Text(
+          'Stops and fares are approximate and may change. Confirm with the operator.',
+          style: TextStyle(
+            color: Color(0xFF748198),
+            fontSize: 11,
+            height: 1.35,
+          ),
+        ),
+      ],
     );
   }
 }
