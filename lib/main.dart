@@ -118,7 +118,24 @@ class _RouteHomeState extends State<RouteHome> {
   final _originController = TextEditingController(text: 'My location');
   final _destinationController = TextEditingController();
   List<KathmanduRoute> _matches = const [];
+  List<KathmanduRoute> _routes = const [];
   bool _searched = false;
+  bool _loadingRoutes = true;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadRoutes();
+  }
+
+  Future<void> _loadRoutes() async {
+    final routes = await loadKathmanduRoutes();
+    if (!mounted) return;
+    setState(() {
+      _routes = routes;
+      _loadingRoutes = false;
+    });
+  }
 
   @override
   void dispose() {
@@ -135,10 +152,12 @@ class _RouteHomeState extends State<RouteHome> {
 
     setState(() {
       _searched = true;
-      if (destination.isEmpty) {
+      if (_loadingRoutes) {
+        _matches = const [];
+      } else if (destination.isEmpty) {
         _matches = const [];
       } else if (origin.isEmpty) {
-        _matches = kathmanduPublicRoutes
+        _matches = _routes
             .where(
               (route) => route.stops.any(
                 (stop) =>
@@ -147,7 +166,7 @@ class _RouteHomeState extends State<RouteHome> {
             )
             .toList();
       } else {
-        _matches = kathmanduPublicRoutes
+        _matches = _routes
             .where((route) => route.serves(origin, destination))
             .toList();
       }
@@ -478,6 +497,8 @@ class RouteResults extends StatelessWidget {
                     child: Icon(
                       route.mode == PublicTransportMode.tempo
                           ? Icons.electric_rickshaw_rounded
+                          : route.mode == PublicTransportMode.micro
+                          ? Icons.airport_shuttle_rounded
                           : Icons.directions_bus_rounded,
                       color: route.mode == PublicTransportMode.tempo
                           ? const Color(0xFFE04F67)
@@ -498,7 +519,7 @@ class RouteResults extends StatelessWidget {
                         ),
                         const SizedBox(height: 3),
                         Text(
-                          '${route.modeLabel}  •  NPR ${route.approximateFareNpr}  •  ${route.approximateDuration}',
+                          '${route.modeLabel}  •  ${route.operators.isEmpty ? 'Operator not listed' : route.operators.join(', ')}',
                           style: const TextStyle(
                             color: Color(0xFF748198),
                             fontSize: 12,
@@ -513,7 +534,7 @@ class RouteResults extends StatelessWidget {
           ),
         ),
         const Text(
-          'Stops and fares are approximate and may change. Confirm with the operator.',
+          'Source: RouteKhoji. Routes and stops may change; confirm with the operator.',
           style: TextStyle(
             color: Color(0xFF748198),
             fontSize: 11,

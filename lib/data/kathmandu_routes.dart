@@ -1,132 +1,92 @@
-enum PublicTransportMode { bus, tempo }
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
+
+enum PublicTransportMode { bus, tempo, localTransport, micro }
 
 class KathmanduRoute {
   const KathmanduRoute({
+    required this.id,
     required this.name,
     required this.mode,
+    required this.operators,
+    required this.vehicleTypes,
     required this.stops,
-    required this.approximateFareNpr,
-    required this.approximateDuration,
+    required this.bidirectional,
   });
 
+  final String id;
   final String name;
   final PublicTransportMode mode;
+  final List<String> operators;
+  final List<String> vehicleTypes;
   final List<String> stops;
-  final int approximateFareNpr;
-  final String approximateDuration;
+  final bool bidirectional;
 
-  String get modeLabel =>
-      mode == PublicTransportMode.bus ? 'Local bus' : 'Tempo';
+  String get modeLabel {
+    switch (mode) {
+      case PublicTransportMode.bus:
+        return 'Bus';
+      case PublicTransportMode.tempo:
+        return 'Safa tempo';
+      case PublicTransportMode.localTransport:
+        return 'Local transport';
+      case PublicTransportMode.micro:
+        return 'Micro';
+    }
+  }
+
+  factory KathmanduRoute.fromJson(Map<String, dynamic> json) {
+    final vehicleTypes = (json['vehicleTypes'] as List<dynamic>? ?? const [])
+        .map((value) => value.toString())
+        .toList();
+    final joinedTypes = vehicleTypes.join(' ').toLowerCase();
+    final mode = joinedTypes.contains('tempo')
+        ? PublicTransportMode.tempo
+        : joinedTypes.contains('micro')
+        ? PublicTransportMode.micro
+        : joinedTypes.contains('local')
+        ? PublicTransportMode.localTransport
+        : PublicTransportMode.bus;
+
+    return KathmanduRoute(
+      id: json['id'] as String,
+      name: json['name'] as String,
+      mode: mode,
+      operators: (json['operators'] as List<dynamic>? ?? const [])
+          .map((value) => value.toString())
+          .toList(),
+      vehicleTypes: vehicleTypes,
+      stops: (json['stops'] as List<dynamic>)
+          .map((value) => value.toString())
+          .toList(),
+      bidirectional: json['bidirectional'] as bool? ?? true,
+    );
+  }
 
   bool serves(String origin, String destination) {
-    final normalizedOrigin = origin.toLowered().trim();
-    final normalizedDestination = destination.toLowered().trim();
+    final normalizedOrigin = origin.toLowerCase().trim();
+    final normalizedDestination = destination.toLowerCase().trim();
     if (normalizedOrigin.isEmpty || normalizedDestination.isEmpty) {
       return false;
     }
 
     final originMatch = stops.any(
-      (stop) => stop.toLowered().contains(normalizedOrigin),
+      (stop) => stop.toLowerCase().contains(normalizedOrigin),
     );
     final destinationMatch = stops.any(
-      (stop) => stop.toLowered().contains(normalizedDestination),
+      (stop) => stop.toLowerCase().contains(normalizedDestination),
     );
     return originMatch && destinationMatch;
   }
 }
 
-extension on String {
-  String toLowered() => toLowerCase();
+Future<List<KathmanduRoute>> loadKathmanduRoutes() async {
+  final source = await rootBundle.loadString(
+    'assets/data/kathmandu_valley_routes.json',
+  );
+  final decoded = jsonDecode(source) as List<dynamic>;
+  return decoded
+      .map((value) => KathmanduRoute.fromJson(value as Map<String, dynamic>))
+      .toList();
 }
-
-const kathmanduPublicRoutes = <KathmanduRoute>[
-  KathmanduRoute(
-    name: 'Kalanki - Koteshwor',
-    mode: PublicTransportMode.bus,
-    stops: ['Kalanki', 'Tripureshwor', 'Ratnapark', 'Baneshwor', 'Koteshwor'],
-    approximateFareNpr: 35,
-    approximateDuration: '45-60 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Lagankhel',
-    mode: PublicTransportMode.bus,
-    stops: ['Ratnapark', 'Maitighar', 'Balkhu', 'Satdobato', 'Lagankhel'],
-    approximateFareNpr: 30,
-    approximateDuration: '35-50 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Bhaktapur',
-    mode: PublicTransportMode.bus,
-    stops: [
-      'Ratnapark',
-      'Baneshwor',
-      'Koteshwor',
-      'Kaushaltar',
-      'Suryabinayak',
-      'Bhaktapur',
-    ],
-    approximateFareNpr: 50,
-    approximateDuration: '60-90 min',
-  ),
-  KathmanduRoute(
-    name: 'Gongabu - Ratnapark',
-    mode: PublicTransportMode.tempo,
-    stops: ['Gongabu', 'Samakhusi', 'Sorhakhutte', 'Lainchaur', 'Ratnapark'],
-    approximateFareNpr: 25,
-    approximateDuration: '25-40 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Koteshwor',
-    mode: PublicTransportMode.tempo,
-    stops: [
-      'Ratnapark',
-      'Maitighar',
-      'Bijulibazar',
-      'New Baneshwor',
-      'Koteshwor',
-    ],
-    approximateFareNpr: 30,
-    approximateDuration: '30-45 min',
-  ),
-  KathmanduRoute(
-    name: 'Lagankhel - Gongabu',
-    mode: PublicTransportMode.bus,
-    stops: ['Lagankhel', 'Satdobato', 'Balkhu', 'Kalanki', 'Balaju', 'Gongabu'],
-    approximateFareNpr: 45,
-    approximateDuration: '60-75 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Budhanilkantha',
-    mode: PublicTransportMode.bus,
-    stops: [
-      'Ratnapark',
-      'Lainchaur',
-      'Chabahil',
-      'Maharajgunj',
-      'Budhanilkantha',
-    ],
-    approximateFareNpr: 40,
-    approximateDuration: '45-60 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Dakshinkali',
-    mode: PublicTransportMode.bus,
-    stops: ['Ratnapark', 'Tripureshwor', 'Balkhu', 'Chovar', 'Dakshinkali'],
-    approximateFareNpr: 60,
-    approximateDuration: '60-75 min',
-  ),
-  KathmanduRoute(
-    name: 'Ratnapark - Sankhu',
-    mode: PublicTransportMode.bus,
-    stops: ['Ratnapark', 'Maitighar', 'Chabahil', 'Jorpati', 'Sankhu'],
-    approximateFareNpr: 55,
-    approximateDuration: '60-75 min',
-  ),
-  KathmanduRoute(
-    name: 'Koteshwor - Kalanki',
-    mode: PublicTransportMode.tempo,
-    stops: ['Koteshwor', 'Baneshwor', 'Ratnapark', 'Kalanki'],
-    approximateFareNpr: 35,
-    approximateDuration: '45-60 min',
-  ),
-];

@@ -20,6 +20,7 @@ void main() {
 
   testWidgets('finds Kathmandu local routes', (WidgetTester tester) async {
     await tester.pumpWidget(const RouteManduApp());
+    await tester.pumpAndSettle();
 
     await tester.enterText(find.byType(TextField).last, 'Koteshwor');
     await tester.tap(find.text('Find routes'));

@@ -14,7 +14,10 @@ flutter run
 
 ## Kathmandu local transport data
 
-The app includes a curated list of commonly operated Kathmandu local bus and
-tempo routes. It does not copy a government or operator timetable. Stop lists,
-fares, operating hours, and route alignments can change; verify them with the
-transport operator before travel.
+The app includes 28 Kathmandu Valley bus and local-vehicle routes sourced from
+the public RouteKhoji dataset:
+https://routes.nepalwide.org/valley/
+
+The dataset includes ordered stops and operator/vehicle metadata. Fare and
+operating-time values are intentionally omitted until separately verified.
+Route alignments can change; confirm with the transport operator before travel.
