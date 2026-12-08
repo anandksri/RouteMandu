@@ -7,7 +7,7 @@ void main() {
     await tester.pumpWidget(const RouteManduApp());
 
     expect(find.text('RouteMandu'), findsOneWidget);
-    expect(find.text('Where do you want to go?'), findsOneWidget);
+    expect(find.text('Where do you want\nto go?'), findsOneWidget);
     expect(find.text('Find routes'), findsOneWidget);
     expect(find.text('Network operating normally'), findsOneWidget);
 

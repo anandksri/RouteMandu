@@ -9,16 +9,36 @@ class RouteManduApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const navy = Color(0xFF102A56);
+    const blue = Color(0xFF2474FF);
+
     return MaterialApp(
       title: 'RouteMandu',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF1A73E8),
+          seedColor: blue,
+          primary: blue,
+          onPrimary: Colors.white,
+          surface: Colors.white,
           brightness: Brightness.light,
         ),
-        scaffoldBackgroundColor: const Color(0xFFF4F7FB),
+        scaffoldBackgroundColor: const Color(0xFFF5F7FB),
+        textTheme: const TextTheme(
+          headlineMedium: TextStyle(
+            color: navy,
+            fontSize: 28,
+            height: 1.15,
+            fontWeight: FontWeight.w800,
+            letterSpacing: -0.6,
+          ),
+          titleLarge: TextStyle(
+            color: navy,
+            fontSize: 18,
+            fontWeight: FontWeight.w800,
+          ),
+        ),
       ),
       home: const HomePage(),
     );
@@ -35,37 +55,38 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   int _selectedIndex = 0;
 
+  static const _pages = <Widget>[
+    RouteHome(),
+    ExplorePage(),
+    TripsPage(),
+    ProfilePage(),
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: IndexedStack(
-          index: _selectedIndex,
-          children: const [
-            RouteHome(),
-            PlaceholderPage(title: 'Explore', icon: Icons.map_outlined),
-            PlaceholderPage(
-              title: 'My trips',
-              icon: Icons.confirmation_number_outlined,
-            ),
-            PlaceholderPage(title: 'Profile', icon: Icons.person_outline),
-          ],
-        ),
+        child: IndexedStack(index: _selectedIndex, children: _pages),
       ),
       bottomNavigationBar: NavigationBar(
+        height: 74,
+        elevation: 8,
+        backgroundColor: Colors.white,
+        indicatorColor: const Color(0xFFEAF1FF),
         selectedIndex: _selectedIndex,
+        labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
         onDestinationSelected: (index) {
           setState(() => _selectedIndex = index);
         },
         destinations: const [
           NavigationDestination(
-            icon: Icon(Icons.directions_outlined),
-            selectedIcon: Icon(Icons.directions),
+            icon: Icon(Icons.alt_route_outlined),
+            selectedIcon: Icon(Icons.alt_route),
             label: 'Routes',
           ),
           NavigationDestination(
             icon: Icon(Icons.map_outlined),
-            selectedIcon: Icon(Icons.map),
+            selectedIcon: Icon(Icons.map_rounded),
             label: 'Explore',
           ),
           NavigationDestination(
@@ -90,132 +111,185 @@ class RouteHome extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
       children: [
-        Row(
-          children: [
-            Container(
-              width: 44,
-              height: 44,
-              decoration: BoxDecoration(
-                color: const Color(0xFF1A73E8),
-                borderRadius: BorderRadius.circular(14),
-              ),
-              child: const Icon(Icons.route_rounded, color: Colors.white),
-            ),
-            const SizedBox(width: 12),
-            const Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    'RouteMandu',
-                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
-                  ),
-                  Text(
-                    'Plan your journey',
-                    style: TextStyle(color: Color(0xFF68758A)),
-                  ),
-                ],
-              ),
-            ),
-            IconButton(
-              onPressed: () {},
-              tooltip: 'Notifications',
-              icon: const Icon(Icons.notifications_none_rounded),
-            ),
-          ],
+        const AppHeader(),
+        const SizedBox(height: 26),
+        Text(
+          'Where do you want\nto go?',
+          style: Theme.of(context).textTheme.headlineMedium,
         ),
-        const SizedBox(height: 22),
-        const Text(
-          'Where do you want to go?',
-          style: TextStyle(
-            fontSize: 25,
-            height: 1.15,
-            fontWeight: FontWeight.w800,
-          ),
-        ),
-        const SizedBox(height: 16),
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: Colors.white,
-            borderRadius: BorderRadius.circular(20),
-            boxShadow: const [
-              BoxShadow(
-                blurRadius: 18,
-                offset: Offset(0, 8),
-                color: Color(0x140F172A),
-              ),
-            ],
-          ),
-          child: Column(
-            children: [
-              const LocationField(
-                icon: Icons.my_location,
-                iconColor: Color(0xFF1A73E8),
-                label: 'Starting point',
-                value: 'My location',
-              ),
-              const Padding(
-                padding: EdgeInsets.only(left: 15),
-                child: Align(
-                  alignment: Alignment.centerLeft,
-                  child: SizedBox(
-                    height: 24,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        border: Border(
-                          left: BorderSide(color: Color(0xFFD5DDE8), width: 2),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-              const LocationField(
-                icon: Icons.location_on_outlined,
-                iconColor: Color(0xFFE94B4B),
-                label: 'Destination',
-                value: 'Choose a station',
-              ),
-              const SizedBox(height: 14),
-              SizedBox(
-                width: double.infinity,
-                height: 52,
-                child: FilledButton.icon(
-                  onPressed: () {},
-                  icon: const Icon(Icons.search),
-                  label: const Text('Find routes'),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 22),
+        const SizedBox(height: 18),
+        const JourneyCard(),
+        const SizedBox(height: 18),
         const StatusCard(),
-        const SizedBox(height: 22),
-        const Text(
-          'Quick actions',
-          style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
-        ),
+        const SizedBox(height: 24),
+        Text('Quick actions', style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 12),
         const Row(
           children: [
             Expanded(
-              child: QuickAction(icon: Icons.near_me_outlined, label: 'Nearby'),
+              child: QuickAction(
+                icon: Icons.near_me_rounded,
+                label: 'Nearby',
+                color: Color(0xFF2474FF),
+              ),
             ),
             SizedBox(width: 10),
             Expanded(
-              child: QuickAction(icon: Icons.alt_route, label: 'Lines'),
+              child: QuickAction(
+                icon: Icons.route_rounded,
+                label: 'Lines',
+                color: Color(0xFF7655CC),
+              ),
             ),
             SizedBox(width: 10),
             Expanded(
-              child: QuickAction(icon: Icons.payments_outlined, label: 'Fares'),
+              child: QuickAction(
+                icon: Icons.payments_rounded,
+                label: 'Fares',
+                color: Color(0xFFF29F44),
+              ),
             ),
           ],
         ),
       ],
+    );
+  }
+}
+
+class AppHeader extends StatelessWidget {
+  const AppHeader({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        ClipRRect(
+          borderRadius: BorderRadius.circular(13),
+          child: Image.asset(
+            'assets/routemandu_logo.png',
+            width: 44,
+            height: 44,
+            fit: BoxFit.cover,
+          ),
+        ),
+        const SizedBox(width: 11),
+        const Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'RouteMandu',
+                style: TextStyle(
+                  color: Color(0xFF102A56),
+                  fontSize: 19,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              Text(
+                'Plan your journey',
+                style: TextStyle(
+                  color: Color(0xFF748198),
+                  fontSize: 13,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ],
+          ),
+        ),
+        Container(
+          width: 42,
+          height: 42,
+          decoration: BoxDecoration(
+            color: Colors.white,
+            borderRadius: BorderRadius.circular(13),
+            border: Border.all(color: const Color(0xFFE8EDF5)),
+          ),
+          child: IconButton(
+            onPressed: () {},
+            tooltip: 'Notifications',
+            icon: const Icon(
+              Icons.notifications_none_rounded,
+              color: Color(0xFF102A56),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class JourneyCard extends StatelessWidget {
+  const JourneyCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: const Color(0xFFE8EDF5)),
+        boxShadow: const [
+          BoxShadow(
+            blurRadius: 20,
+            offset: Offset(0, 8),
+            color: Color(0x120F172A),
+          ),
+        ],
+      ),
+      child: Column(
+        children: [
+          const LocationField(
+            icon: Icons.my_location_rounded,
+            iconColor: Color(0xFF2474FF),
+            label: 'Starting point',
+            value: 'My location',
+          ),
+          const Padding(
+            padding: EdgeInsets.only(left: 15),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: SizedBox(
+                height: 28,
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    border: Border(
+                      left: BorderSide(color: Color(0xFFD7DEEA), width: 2),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+          const LocationField(
+            icon: Icons.location_on_rounded,
+            iconColor: Color(0xFFE04F67),
+            label: 'Destination',
+            value: 'Choose a station',
+          ),
+          const SizedBox(height: 14),
+          SizedBox(
+            width: double.infinity,
+            height: 54,
+            child: FilledButton.icon(
+              style: FilledButton.styleFrom(
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                backgroundColor: const Color(0xFF2474FF),
+              ),
+              onPressed: () {},
+              icon: const Icon(Icons.search_rounded),
+              label: const Text(
+                'Find routes',
+                style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -244,7 +318,7 @@ class LocationField extends StatelessWidget {
       ),
       child: Row(
         children: [
-          Icon(icon, color: iconColor, size: 21),
+          Icon(icon, color: iconColor, size: 22),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -253,22 +327,24 @@ class LocationField extends StatelessWidget {
                 Text(
                   label,
                   style: const TextStyle(
-                    color: Color(0xFF68758A),
+                    color: Color(0xFF748198),
                     fontSize: 12,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
                 const SizedBox(height: 2),
                 Text(
                   value,
                   style: const TextStyle(
+                    color: Color(0xFF102A56),
                     fontSize: 15,
-                    fontWeight: FontWeight.w700,
+                    fontWeight: FontWeight.w800,
                   ),
                 ),
               ],
             ),
           ),
-          const Icon(Icons.chevron_right_rounded, color: Color(0xFF98A3B3)),
+          const Icon(Icons.chevron_right_rounded, color: Color(0xFFABB4C3)),
         ],
       ),
     );
@@ -283,13 +359,13 @@ class StatusCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: const Color(0xFFEAF8EF),
+        color: const Color(0xFFEAF8F0),
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: const Color(0xFFD1EBDD)),
+        border: Border.all(color: const Color(0xFFD3EADC)),
       ),
       child: const Row(
         children: [
-          Icon(Icons.check_circle, color: Color(0xFF16834B)),
+          Icon(Icons.check_circle_rounded, color: Color(0xFF16834B)),
           SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -297,7 +373,10 @@ class StatusCard extends StatelessWidget {
               children: [
                 Text(
                   'Network operating normally',
-                  style: TextStyle(fontWeight: FontWeight.w800),
+                  style: TextStyle(
+                    color: Color(0xFF163F2B),
+                    fontWeight: FontWeight.w800,
+                  ),
                 ),
                 SizedBox(height: 2),
                 Text(
@@ -315,50 +394,139 @@ class StatusCard extends StatelessWidget {
 }
 
 class QuickAction extends StatelessWidget {
-  const QuickAction({required this.icon, required this.label, super.key});
+  const QuickAction({
+    required this.icon,
+    required this.label,
+    required this.color,
+    super.key,
+  });
 
   final IconData icon;
   final String label;
+  final Color color;
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 92,
+      height: 96,
       decoration: BoxDecoration(
         color: Colors.white,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(17),
+        border: Border.all(color: const Color(0xFFE8EDF5)),
       ),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(icon, color: const Color(0xFF1A73E8)),
-          const SizedBox(height: 8),
-          Text(label, style: const TextStyle(fontWeight: FontWeight.w700)),
+          Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(
+              color: color.withValues(alpha: 0.11),
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Icon(icon, color: color, size: 21),
+          ),
+          const SizedBox(height: 7),
+          Text(
+            label,
+            style: const TextStyle(
+              color: Color(0xFF102A56),
+              fontSize: 13,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
         ],
       ),
     );
   }
 }
 
-class PlaceholderPage extends StatelessWidget {
-  const PlaceholderPage({required this.title, required this.icon, super.key});
+class ExplorePage extends StatelessWidget {
+  const ExplorePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const BrandPlaceholder(
+      title: 'Explore',
+      subtitle: 'Discover stations and lines around you',
+      icon: Icons.map_rounded,
+    );
+  }
+}
+
+class TripsPage extends StatelessWidget {
+  const TripsPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const BrandPlaceholder(
+      title: 'My trips',
+      subtitle: 'Saved routes and recent journeys',
+      icon: Icons.confirmation_number_rounded,
+    );
+  }
+}
+
+class ProfilePage extends StatelessWidget {
+  const ProfilePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const BrandPlaceholder(
+      title: 'Profile',
+      subtitle: 'Preferences and account settings',
+      icon: Icons.person_rounded,
+    );
+  }
+}
+
+class BrandPlaceholder extends StatelessWidget {
+  const BrandPlaceholder({
+    required this.title,
+    required this.subtitle,
+    required this.icon,
+    super.key,
+  });
 
   final String title;
+  final String subtitle;
   final IconData icon;
 
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icon, size: 48, color: const Color(0xFF1A73E8)),
-          const SizedBox(height: 12),
-          Text(
-            title,
-            style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800),
-          ),
-        ],
+      child: Padding(
+        padding: const EdgeInsets.all(32),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ClipRRect(
+              borderRadius: BorderRadius.circular(18),
+              child: Image.asset(
+                'assets/routemandu_logo.png',
+                width: 72,
+                height: 72,
+              ),
+            ),
+            const SizedBox(height: 18),
+            Icon(icon, size: 34, color: const Color(0xFF2474FF)),
+            const SizedBox(height: 12),
+            Text(
+              title,
+              style: const TextStyle(
+                color: Color(0xFF102A56),
+                fontSize: 22,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              subtitle,
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: Color(0xFF748198)),
+            ),
+          ],
+        ),
       ),
     );
   }
