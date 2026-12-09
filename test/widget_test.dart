@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:routemandu/data/kathmandu_routes.dart';
 import 'package:routemandu/main.dart';
 
 void main() {
@@ -27,5 +28,36 @@ void main() {
     await tester.pump();
 
     expect(find.textContaining('route'), findsWidgets);
+  });
+
+  test('maps a typed Kathmandu route model', () {
+    final route = KathmanduRoute.fromJson({
+      'id': 'test-route',
+      'name': 'Test Route',
+      'category': 'valley',
+      'operators': ['Test Operator'],
+      'vehicleTypes': ['Bus'],
+      'bidirectional': true,
+      'serviceStatus': 'unverified',
+      'fareRangeNpr': null,
+      'operatingHours': null,
+      'lastVerifiedAt': null,
+      'sourceName': 'RouteKhoji',
+      'sourceUrl': 'https://routes.nepalwide.org/valley/',
+      'stops': [
+        {
+          'id': 'test-stop',
+          'name': 'Test Stop',
+          'aliases': ['TS'],
+          'latitude': null,
+          'longitude': null,
+        },
+      ],
+    });
+
+    expect(route.id, 'test-route');
+    expect(route.orderedStops.first.id, 'test-stop');
+    expect(route.orderedStops.first.aliases, ['TS']);
+    expect(route.source.name, 'RouteKhoji');
   });
 }

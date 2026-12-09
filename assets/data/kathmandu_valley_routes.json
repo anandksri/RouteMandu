@@ -1,1940 +1,5837 @@
-[
-  {
-    "id": "sajha-yatayat-1",
-    "name": "Sajha Yatayat 1: Lagankhel – Gongabu Bus Park",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "lagankhel",
-      "kumari-pati",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "kupandol",
-      "tripureshwor",
-      "rnac",
-      "jamal",
-      "lainchaur",
-      "lazimpat",
-      "panipokhari",
-      "presidents-residence",
-      "teaching-hospital",
-      "narayan-gopal-chowk",
-      "basundhara",
-      "samakhusi",
-      "gongabu",
-      "gongabu-bus-park"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Lagankhel",
-      "Kumari Pati",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC",
-      "Jamal",
-      "Lainchaur",
-      "Lazimpat",
-      "Panipokhari",
-      "President's Residence",
-      "Teaching Hospital",
-      "Narayan Gopal Chowk",
-      "Basundhara",
-      "Samakhusi",
-      "Gongabu",
-      "Gongabu Bus Park"
-    ]
+{
+  "schemaVersion": 1,
+  "datasetSource": {
+    "name": "RouteKhoji",
+    "url": "https://routes.nepalwide.org/valley/",
+    "retrievedAt": "2026-12-09",
+    "verificationStatus": "source-matched-client-dataset",
+    "licenseOrTermsUrl": "https://routes.nepalwide.org/terms"
   },
-  {
-    "id": "sajha-yatayat-2",
-    "name": "Sajha Yatayat 2: Lagankhel – Budhanilkantha",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "lagankhel",
-      "kumari-pati",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "kupandol",
-      "tripureshwor",
-      "rnac",
-      "jamal",
-      "lainchaur",
-      "lazimpat",
-      "panipokhari",
-      "presidents-residence",
-      "teaching-hospital",
-      "narayan-gopal-chowk",
-      "gangalal-hospital",
-      "neuro-hospital",
-      "golfutar",
-      "telecom-chowk",
-      "hattigauda",
-      "chapali",
-      "deuba-chowk",
-      "budhanilkantha"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Lagankhel",
-      "Kumari Pati",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC",
-      "Jamal",
-      "Lainchaur",
-      "Lazimpat",
-      "Panipokhari",
-      "President's Residence",
-      "Teaching Hospital",
-      "Narayan Gopal Chowk",
-      "Gangalal Hospital",
-      "Neuro Hospital",
-      "Golfutar",
-      "Telecom Chowk",
-      "Hattigauda",
-      "Chapali",
-      "Deuba Chowk",
-      "Budhanilkantha"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-3",
-    "name": "Sajha Yatayat 3: Godawari – Ratnapark",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "godawari",
-      "taukhel",
-      "handegaun",
-      "badegaun",
-      "harisiddhi",
-      "hattiban",
-      "khumaltar",
-      "satdobato",
-      "lagankhel",
-      "kumari-pati",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "kupandol",
-      "tripureshwor",
-      "rnac",
-      "ratnapark"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Godawari",
-      "Taukhel",
-      "Handegaun",
-      "Badegaun",
-      "Harisiddhi",
-      "Hattiban",
-      "Khumaltar",
-      "Satdobato",
-      "Lagankhel",
-      "Kumari Pati",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC",
-      "Ratnapark"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-4",
-    "name": "Sajha Yatayat 4: Lamatar – Ratnapark",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "lamatar",
-      "dungin",
-      "lubhu",
-      "school-chowk",
-      "sanagaun",
-      "kamalpokhari",
-      "imadol-krishna-mandir",
-      "ratamakai-chowk",
-      "kist-hospital",
-      "gwarko",
-      "satdobato",
-      "lagankhel",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "kupandol",
-      "tripureshwor",
-      "rnac",
-      "jamal",
-      "lazimpat",
-      "lainchaur",
-      "ratnapark"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Lamatar",
-      "Dungin",
-      "Lubhu",
-      "School Chowk",
-      "Sanagaun",
-      "Kamalpokhari",
-      "Imadol Krishna Mandir",
-      "Ratamakai Chowk",
-      "Kist Hospital",
-      "Gwarko",
-      "Satdobato",
-      "Lagankhel",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC",
-      "Jamal",
-      "Lazimpat",
-      "Lainchaur",
-      "Ratnapark"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-5",
-    "name": "Sajha Yatayat 5: Thankot – Tribhuvan International Airport",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "thankot",
-      "tribhuvan-park",
-      "checkpost",
-      "satungal",
-      "naikap",
-      "dui-adda",
-      "kalanki",
-      "kalanki-mandir",
-      "ravibhawan",
-      "soltimod",
-      "kalimati",
-      "tek",
-      "vipreshwar",
-      "n-a-bh",
-      "ratnapark",
-      "singha-durbar",
-      "maitighar",
-      "bijuli-bazar",
-      "naya-baneshwar",
-      "tinkune",
-      "sinamangal",
-      "tribhuvan-international-airport"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Thankot",
-      "Tribhuvan Park",
-      "Checkpost",
-      "Satungal",
-      "Naikap",
-      "Dui Adda",
-      "Kalanki",
-      "Kalanki Mandir",
-      "Ravibhawan",
-      "Soltimod",
-      "Kalimati",
-      "Tek",
-      "Vipreshwar",
-      "N.A.Bh",
-      "Ratnapark",
-      "Singha Durbar",
-      "Maitighar",
-      "Bijuli Bazar",
-      "Naya Baneshwar",
-      "Tinkune",
-      "Sinamangal",
-      "Tribhuvan International Airport (Airport, TIA)"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-6",
-    "name": "Sajha Yatayat 6: Thankot – Budhanilkantha",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "thankot",
-      "tribhuvan-park",
-      "checkpost",
-      "satungal",
-      "naikap",
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "banasthali",
-      "balaju",
-      "gokarna-bus-park",
-      "samakhusi",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "gangalal-hospital",
-      "neuro-hospital",
-      "golfutar",
-      "hattigauda",
-      "deuba-chowk",
-      "budhanilkantha"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Thankot",
-      "Tribhuvan Park",
-      "Checkpost",
-      "Satungal",
-      "Naikap",
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Banasthali",
-      "Balaju",
-      "Gokarna Bus Park",
-      "Samakhusi",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Gangalal Hospital",
-      "Neuro Hospital",
-      "Golfutar",
-      "Hattigauda",
-      "Deuba Chowk",
-      "Budhanilkantha"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-7",
-    "name": "Sajha Yatayat 7: Lele – Jamal",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "lele",
-      "tikabhairav",
-      "takhal",
-      "pyanggaun",
-      "thecho",
-      "sunakothi",
-      "dholahiti",
-      "khumaltar",
-      "chapagaun-dobato",
-      "lagankhel",
-      "kumari-pati",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "kupandol",
-      "tripureshwor",
-      "rnac",
-      "jamal"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Lele",
-      "Tikabhairav",
-      "Takhal",
-      "Pyanggaun",
-      "Thecho",
-      "Sunakothi",
-      "Dholahiti",
-      "Khumaltar",
-      "Chapagaun Dobato",
-      "Lagankhel",
-      "Kumari Pati",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC",
-      "Jamal"
-    ]
-  },
-  {
-    "id": "sajha-yatayat-8",
-    "name": "Sajha Yatayat 8: Bungamati – Jamal",
-    "category": "valley",
-    "operators": [
-      "Sajha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "bungamati",
-      "bhaisepati",
-      "nakkhu",
-      "ekantakuna",
-      "lagankhel",
-      "jawalakhel",
-      "pulchowk",
-      "kupandol",
-      "thapathali",
-      "singha-durbar",
-      "bhadrakali",
-      "rnac",
-      "jamal"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Bungamati",
-      "Bhaisepati",
-      "Nakkhu",
-      "Ekantakuna",
-      "Lagankhel",
-      "Jawalakhel",
-      "Pulchowk",
-      "Kupandol",
-      "Thapathali",
-      "Singha Durbar",
-      "Bhadrakali",
-      "RNAC",
-      "Jamal"
-    ]
-  },
-  {
-    "id": "mahanagar-yatayat-1",
-    "name": "Mahanagar Yatayat 1: Chandragiri – Dhulikhel Hospital",
-    "category": "valley",
-    "operators": [
-      "Mahanagar Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "chandragiri",
-      "thankot-checkpost",
-      "gurjudhara",
-      "satungal",
-      "balkhu-pul",
-      "naikap",
-      "tinthana",
-      "dhungeadda",
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "thulo-bharyang",
-      "sano-bharyang",
-      "dhungedhara",
-      "banasthali",
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "gausala",
-      "pingalasthan",
-      "tilganga-hospital",
-      "tribhuvan-international-airport",
-      "sinamangal",
-      "tinkune",
-      "koteshwor",
-      "jadibutti",
-      "lokanthali",
-      "kausaltar",
-      "gatthaghar",
-      "chardobato",
-      "thimi",
-      "radhe-radhe",
-      "sirjananagar",
-      "sallaghari",
-      "suryabinayak",
-      "aadarsha",
-      "jagati",
-      "milan-chowk",
-      "palanse",
-      "sanga",
-      "baisepati",
-      "janagal",
-      "25-kilo",
-      "tindobato",
-      "banepa",
-      "28-kilo",
-      "basghari",
-      "dhulikhel",
-      "dhulikhel-hospital"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Chandragiri",
-      "Thankot Checkpost",
-      "Gurjudhara",
-      "Satungal",
-      "Balkhu Pul",
-      "Naikap",
-      "Tinthana",
-      "Dhungeadda",
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Thulo Bharyang",
-      "Sano Bharyang",
-      "Dhungedhara",
-      "Banasthali",
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Gausala",
-      "Pingalasthan",
-      "Tilganga Hospital",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Sinamangal",
-      "Tinkune",
-      "Koteshwor",
-      "Jadibutti",
-      "Lokanthali",
-      "Kausaltar",
-      "Gatthaghar",
-      "Chardobato",
-      "Thimi",
-      "Radhe Radhe",
-      "Sirjananagar",
-      "Sallaghari",
-      "Suryabinayak",
-      "Aadarsha",
-      "Jagati",
-      "Milan Chowk",
-      "Palanse",
-      "Sanga",
-      "Baisepati",
-      "Janagal",
-      "25 Kilo",
-      "Tindobato",
-      "Banepa",
-      "28 Kilo",
-      "Basghari",
-      "Dhulikhel",
-      "Dhulikhel Hospital"
-    ]
-  },
-  {
-    "id": "mahanagar-yatayat-2",
-    "name": "Mahanagar Yatayat 2: Kalanki Loop (via Balkhu)",
-    "category": "valley",
-    "operators": [
-      "Mahanagar Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "kalanki",
-      "balkhu",
-      "ekantakuna",
-      "kusunti",
-      "thasikhel",
-      "mahalaxmisthan",
-      "satdobato",
-      "bnb",
-      "gwarko",
-      "balkumari-kharibot",
-      "balkumari",
-      "koteshwor",
-      "tinkune",
-      "sinamangal",
-      "tribhuvan-international-airport",
-      "tilganga-hospital",
-      "pingalasthan",
-      "gausala",
-      "jay-bageshwori",
-      "mitrapark",
-      "chabahil",
-      "gopi-krishna",
-      "sukedhara",
-      "dhumbarahi",
-      "chappal-karkhana",
-      "narayan-gopal-chowk",
-      "basundhara",
-      "basundhara-chauki",
-      "talim-kendra",
-      "samakhusi",
-      "gongabu-chowk",
-      "naya-buspark",
-      "machhapokhari",
-      "balaju",
-      "banasthali",
-      "dhungedhara",
-      "sano-bharyang",
-      "thulo-bharyang",
-      "swayambhu",
-      "sitapaila",
-      "bafal",
-      "kalanki"
-    ],
-    "stops": [
-      "Kalanki",
-      "Balkhu",
-      "Ekantakuna",
-      "Kusunti",
-      "Thasikhel",
-      "Mahalaxmisthan",
-      "Satdobato",
-      "BNB",
-      "Gwarko",
-      "Balkumari Kharibot",
-      "Balkumari",
-      "Koteshwor",
-      "Tinkune",
-      "Sinamangal",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Tilganga Hospital",
-      "Pingalasthan",
-      "Gausala",
-      "Jay Bageshwori",
-      "Mitrapark",
-      "Chabahil",
-      "Gopi Krishna",
-      "Sukedhara",
-      "Dhumbarahi",
-      "Chappal Karkhana",
-      "Narayan Gopal Chowk",
-      "Basundhara",
-      "Basundhara Chauki",
-      "Talim Kendra",
-      "Samakhusi",
-      "Gongabu Chowk",
-      "Naya Buspark",
-      "Machhapokhari",
-      "Balaju",
-      "Banasthali",
-      "Dhungedhara",
-      "Sano Bharyang",
-      "Thulo Bharyang",
-      "Swayambhu",
-      "Sitapaila",
-      "Bafal",
-      "Kalanki"
-    ]
-  },
-  {
-    "id": "mahanagar-yatayat-2-via-bafal",
-    "name": "Mahanagar Yatayat 2: Kalanki Loop (via Bafal)",
-    "category": "valley",
-    "operators": [
-      "Mahanagar Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "thulo-bharyang",
-      "sano-bharyang",
-      "dhungedhara",
-      "banasthali",
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "gausala",
-      "pingalasthan",
-      "tilganga-hospital",
-      "tribhuvan-international-airport",
-      "sinamangal",
-      "tinkune",
-      "koteshwor",
-      "balkumari",
-      "balkumari-kharibot",
-      "gwarko",
-      "bnb",
-      "satdobato",
-      "mahalaxmisthan",
-      "thasikhel",
-      "kusunti",
-      "ekantakuna",
-      "balkhu",
-      "kalanki"
-    ],
-    "stops": [
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Thulo Bharyang",
-      "Sano Bharyang",
-      "Dhungedhara",
-      "Banasthali",
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Gausala",
-      "Pingalasthan",
-      "Tilganga Hospital",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Sinamangal",
-      "Tinkune",
-      "Koteshwor",
-      "Balkumari",
-      "Balkumari Kharibot",
-      "Gwarko",
-      "BNB",
-      "Satdobato",
-      "Mahalaxmisthan",
-      "Thasikhel",
-      "Kusunti",
-      "Ekantakuna",
-      "Balkhu",
-      "Kalanki"
-    ]
-  },
-  {
-    "id": "budhanilkantha-yatayat-1",
-    "name": "Budhanilkantha Yatayat 1: Budhanilkantha Temple – Narayangopal Chowk",
-    "category": "valley",
-    "operators": [
-      "Budhanilkantha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "budhanilkantha-temple",
-      "deuba-chowk",
-      "chapali",
-      "hattigauda",
-      "telecom-chowk-special-chowk",
-      "golfutar",
-      "neuro-hospital",
-      "gangalal",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "gausala",
-      "pingalasthan",
-      "tilganga-hospital",
-      "tribhuvan-international-airport",
-      "sinamangal",
-      "tinkune",
-      "koteshwor",
-      "balkumari",
-      "balkumari-kharibot",
-      "gwarko",
-      "bnb",
-      "satdobato",
-      "mahalaxmisthan",
-      "thasikhel",
-      "kusunti",
-      "ekantakuna",
-      "balkhu",
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "thulo-bharyang",
-      "sano-bharyang",
-      "dhungedhara",
-      "banasthali",
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Budhanilkantha Temple",
-      "Deuba Chowk",
-      "Chapali",
-      "Hattigauda",
-      "Telecom Chowk/Special Chowk",
-      "Golfutar",
-      "Neuro Hospital",
-      "Gangalal",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Gausala",
-      "Pingalasthan",
-      "Tilganga Hospital",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Sinamangal",
-      "Tinkune",
-      "Koteshwor",
-      "Balkumari",
-      "Balkumari Kharibot",
-      "Gwarko",
-      "BNB",
-      "Satdobato",
-      "Mahalaxmisthan",
-      "Thasikhel",
-      "Kusunti",
-      "Ekantakuna",
-      "Balkhu",
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Thulo Bharyang",
-      "Sano Bharyang",
-      "Dhungedhara",
-      "Banasthali",
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk"
-    ]
-  },
-  {
-    "id": "budhanilkantha-yatayat-2",
-    "name": "Budhanilkantha Yatayat 2: Budhanilkantha Temple – NAC",
-    "category": "valley",
-    "operators": [
-      "Budhanilkantha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "budhanilkantha-temple",
-      "deuba-chowk",
-      "chapali",
-      "hattigauda",
-      "telecom-chowk-special-chowk",
-      "golfutar",
-      "neuro-hospital",
-      "gangalal",
-      "narayan-gopal-chowk",
-      "teaching-hospital",
-      "presidents-residence",
-      "panipokhari",
-      "lazimpat",
-      "lainchaur",
-      "jamal",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Budhanilkantha Temple",
-      "Deuba Chowk",
-      "Chapali",
-      "Hattigauda",
-      "Telecom Chowk/Special Chowk",
-      "Golfutar",
-      "Neuro Hospital",
-      "Gangalal",
-      "Narayan Gopal Chowk",
-      "Teaching Hospital",
-      "President's Residence",
-      "Panipokhari",
-      "Lazimpat",
-      "Lainchaur",
-      "Jamal",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "riddhi-siddhi-yatayat-1",
-    "name": "Riddhi Siddhi Yatayat 1: Godamchaur – RNAC",
-    "category": "valley",
-    "operators": [
-      "Riddhi Siddhi Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "godamchaur",
-      "om-gaurishankhar-mandir",
-      "baunachaur-bus-stop",
-      "baghkate-dill",
-      "sangachok",
-      "damaltar",
-      "shree-ganesh-mandir",
-      "riddhi-siddhi-bus-park",
-      "lakhur-chowk",
-      "sanagaun",
-      "mahalaxmi",
-      "shanti-pokhari",
-      "sanagaun",
-      "imadol-tempo-park",
-      "imadol-kamal-pokhari",
-      "imadol-kharibot",
-      "imadol-krishna-mandir",
-      "ratamakai-chowk",
-      "ashok-stupa",
-      "gwarko",
-      "balkumari-kharibot",
-      "balkumari",
-      "koteshwor",
-      "tinkune",
-      "shantinagar",
-      "min-bhawan",
-      "new-baneshwor",
-      "alfa-beta",
-      "bijuli-bazar",
-      "babarmahal",
-      "maitighar",
-      "bhadrakali",
-      "sahid-gate",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Godamchaur",
-      "Om Gaurishankhar Mandir",
-      "Baunachaur Bus Stop",
-      "Baghkate Dill",
-      "Sangachok",
-      "Damaltar",
-      "Shree Ganesh Mandir",
-      "Riddhi Siddhi Bus Park",
-      "Lakhur Chowk",
-      "Sanagaun",
-      "Mahalaxmi",
-      "Shanti Pokhari",
-      "Sanagaun",
-      "Imadol Tempo Park",
-      "Imadol Kamal Pokhari",
-      "Imadol Kharibot",
-      "Imadol Krishna Mandir",
-      "Ratamakai Chowk",
-      "Ashok Stupa",
-      "Gwarko",
-      "Balkumari Kharibot",
-      "Balkumari",
-      "Koteshwor",
-      "Tinkune",
-      "Shantinagar",
-      "Min Bhawan",
-      "New Baneshwor",
-      "Alfa Beta",
-      "Bijuli Bazar",
-      "Babarmahal",
-      "Maitighar",
-      "Bhadrakali",
-      "Sahid Gate",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "subhakamana-yatayat-1",
-    "name": "Subhakamana Yatayat: Biruwa – Swayambhu",
-    "category": "valley",
-    "operators": [
-      "Subhakamana Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "biruwa",
-      "biruwa-bus-station",
-      "anantalingeshwor",
-      "mishra-stop",
-      "dhaleko-pipalbot",
-      "chardobato-bus-stop",
-      "sirutar",
-      "milan-chowk",
-      "ikudol",
-      "balkot",
-      "bagmati-yatayat",
-      "balkot-chowk",
-      "balkot",
-      "red-cross-chowk",
-      "kausaltar",
-      "lokanthali",
-      "jadibutti",
-      "koteshwor",
-      "tinkune",
-      "shantinagar",
-      "min-bhawan",
-      "new-baneshwor",
-      "alfa-beta",
-      "bijuli-bazar",
-      "babarmahal",
-      "thapathali",
-      "tripureshwor",
-      "teku",
-      "kalimati",
-      "soltimod",
-      "kalanki-mandir",
-      "kalanki",
-      "syuchatar",
-      "soaltee-dobato-chowk",
-      "sitapaila",
-      "swayambhu"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Biruwa",
-      "Biruwa Bus Station",
-      "Anantalingeshwor",
-      "Mishra Stop",
-      "Dhaleko Pipalbot",
-      "Chardobato Bus Stop",
-      "Sirutar",
-      "Milan Chowk",
-      "Ikudol",
-      "Balkot",
-      "Bagmati Yatayat",
-      "Balkot Chowk",
-      "Balkot",
-      "Red Cross Chowk",
-      "Kausaltar",
-      "Lokanthali",
-      "Jadibutti",
-      "Koteshwor",
-      "Tinkune",
-      "Shantinagar",
-      "Min Bhawan",
-      "New Baneshwor",
-      "Alfa Beta",
-      "Bijuli Bazar",
-      "Babarmahal",
-      "Thapathali",
-      "Tripureshwor",
-      "Teku",
-      "Kalimati",
-      "Soltimod",
-      "Kalanki Mandir",
-      "Kalanki",
-      "Syuchatar",
-      "Soaltee Dobato Chowk",
-      "Sitapaila",
-      "Swayambhu"
-    ]
-  },
-  {
-    "id": "pach-pokhari-yatayat-1",
-    "name": "Pach Pokhari Yatayat: Gurjudhara – Danchi (Dachhi)",
-    "category": "valley",
-    "operators": [
-      "Pach Pokhari Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "gurjudhara",
-      "satungal",
-      "balkhu-pul",
-      "naikap",
-      "tinthana",
-      "dhungeadda",
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "thulo-bharyang",
-      "sano-bharyang",
-      "dhungedhara",
-      "banasthali",
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil",
-      "chuchepati",
-      "boudha",
-      "tusal",
-      "jorpati",
-      "narayantar",
-      "gokarneshwor",
-      "nayapati",
-      "mulpani",
-      "thali",
-      "danchi-dachhi"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Gurjudhara",
-      "Satungal",
-      "Balkhu Pul",
-      "Naikap",
-      "Tinthana",
-      "Dhungeadda",
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Thulo Bharyang",
-      "Sano Bharyang",
-      "Dhungedhara",
-      "Banasthali",
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil",
-      "Chuchepati",
-      "Boudha",
-      "Tusal",
-      "Jorpati",
-      "Narayantar",
-      "Gokarneshwor",
-      "Nayapati",
-      "Mulpani",
-      "Thali",
-      "Danchi (Dachhi)"
-    ]
-  },
-  {
-    "id": "gokarneshwor-yatayat-1",
-    "name": "Gokarneshwor Yatayat: Makalbari – Chabahil",
-    "category": "valley",
-    "operators": [
-      "Gokarneshwor Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "makalbari",
-      "gokarneshwor",
-      "narayantar",
-      "jorpati",
-      "tusal",
-      "boudha",
-      "chuchepati",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "gausala",
-      "pingalasthan",
-      "tilganga-hospital",
-      "tribhuvan-international-airport",
-      "sinamangal",
-      "tinkune",
-      "koteshwor",
-      "balkumari",
-      "balkumari-kharibot",
-      "gwarko",
-      "bnb",
-      "satdobato",
-      "mahalaxmisthan",
-      "thasikhel",
-      "kusunti",
-      "ekantakuna",
-      "balkhu",
-      "kalanki",
-      "bafal",
-      "sitapaila",
-      "swayambhu",
-      "thulo-bharyang",
-      "sano-bharyang",
-      "dhungedhara",
-      "banasthali",
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Makalbari",
-      "Gokarneshwor",
-      "Narayantar",
-      "Jorpati",
-      "Tusal",
-      "Boudha",
-      "Chuchepati",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Gausala",
-      "Pingalasthan",
-      "Tilganga Hospital",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Sinamangal",
-      "Tinkune",
-      "Koteshwor",
-      "Balkumari",
-      "Balkumari Kharibot",
-      "Gwarko",
-      "BNB",
-      "Satdobato",
-      "Mahalaxmisthan",
-      "Thasikhel",
-      "Kusunti",
-      "Ekantakuna",
-      "Balkhu",
-      "Kalanki",
-      "Bafal",
-      "Sitapaila",
-      "Swayambhu",
-      "Thulo Bharyang",
-      "Sano Bharyang",
-      "Dhungedhara",
-      "Banasthali",
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil"
-    ]
-  },
-  {
-    "id": "mayur-yatayat-1",
-    "name": "Mayur Yatayat: Balaju – Dhulikhel",
-    "category": "valley",
-    "operators": [
-      "Mayur Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "balaju",
-      "machhapokhari",
-      "naya-buspark",
-      "gongabu-chowk",
-      "samakhusi",
-      "talim-kendra",
-      "basundhara-chauki",
-      "basundhara",
-      "narayan-gopal-chowk",
-      "chappal-karkhana",
-      "dhumbarahi",
-      "sukedhara",
-      "gopi-krishna",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "gausala",
-      "pingalasthan",
-      "tilganga-hospital",
-      "tribhuvan-international-airport",
-      "sinamangal",
-      "tinkune",
-      "koteshwor",
-      "jadibutti",
-      "lokanthali",
-      "kausaltar",
-      "gatthaghar",
-      "chardobato",
-      "thimi",
-      "radhe-radhe",
-      "sirjananagar",
-      "sallaghari",
-      "suryabinayak",
-      "aadarsha",
-      "jagati",
-      "milan-chowk",
-      "palanse",
-      "sanga",
-      "baisepati",
-      "janagal",
-      "25-kilo",
-      "tindobato",
-      "banepa",
-      "28-kilo",
-      "basghari",
-      "dhulikhel"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Balaju",
-      "Machhapokhari",
-      "Naya Buspark",
-      "Gongabu Chowk",
-      "Samakhusi",
-      "Talim Kendra",
-      "Basundhara Chauki",
-      "Basundhara",
-      "Narayan Gopal Chowk",
-      "Chappal Karkhana",
-      "Dhumbarahi",
-      "Sukedhara",
-      "Gopi Krishna",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Gausala",
-      "Pingalasthan",
-      "Tilganga Hospital",
-      "Tribhuvan International Airport (Airport, TIA)",
-      "Sinamangal",
-      "Tinkune",
-      "Koteshwor",
-      "Jadibutti",
-      "Lokanthali",
-      "Kausaltar",
-      "Gatthaghar",
-      "Chardobato",
-      "Thimi",
-      "Radhe Radhe",
-      "Sirjananagar",
-      "Sallaghari",
-      "Suryabinayak",
-      "Aadarsha",
-      "Jagati",
-      "Milan Chowk",
-      "Palanse",
-      "Sanga",
-      "Baisepati",
-      "Janagal",
-      "25 Kilo",
-      "Tindobato",
-      "Banepa",
-      "28 Kilo",
-      "Basghari",
-      "Dhulikhel"
-    ]
-  },
-  {
-    "id": "digo-sarwajanik-yatayat-1",
-    "name": "Digo Sarwajanik Yatayat: New Buspark – Airport",
-    "category": "valley",
-    "operators": [
-      "Digo Sarwajanik Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "new-buspark",
-      "gongabu",
-      "samakhusi",
-      "golkopakha",
-      "lainchaur",
-      "jamal",
-      "kamalpokhari",
-      "gyaneshwor",
-      "maitidevi",
-      "old-buspark",
-      "sinamangal",
-      "tribhuvan-international-airport"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "New Buspark",
-      "Gongabu",
-      "Samakhusi",
-      "Golkopakha",
-      "Lainchaur",
-      "Jamal",
-      "Kamalpokhari",
-      "Gyaneshwor",
-      "Maitidevi",
-      "Old Buspark",
-      "Sinamangal",
-      "Tribhuvan International Airport (Airport, TIA)"
-    ]
-  },
-  {
-    "id": "chandragiri-yatayat-1",
-    "name": "Chandragiri Yatayat: Nagdhunda Checkpost – Sahidgate",
-    "category": "valley",
-    "operators": [
-      "Chandragiri Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "nagdhunda-checkpost",
-      "nagdhunga",
-      "thankot-chowk",
-      "tribhuvan-park",
-      "thankot-checkpost",
-      "gurjudhara",
-      "satungal",
-      "naikap",
-      "tinthana",
-      "dhungeadda",
-      "kalanki",
-      "soltimod",
-      "kalimati",
-      "teku",
-      "tripureshwor",
-      "sahid-gate",
-      "sundhara",
-      "rnac",
-      "ratnapark",
-      "tudikhel",
-      "bhrikutimandap",
-      "bhadrakali",
-      "sahid-gate"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Nagdhunda Checkpost",
-      "Nagdhunga",
-      "Thankot Chowk",
-      "Tribhuvan Park",
-      "Thankot Checkpost",
-      "Gurjudhara",
-      "Satungal",
-      "Naikap",
-      "Tinthana",
-      "Dhungeadda",
-      "Kalanki",
-      "Soltimod",
-      "Kalimati",
-      "Teku",
-      "Tripureshwor",
-      "Sahid Gate",
-      "Sundhara",
-      "RNAC",
-      "Ratnapark",
-      "Tudikhel",
-      "Bhrikutimandap",
-      "Bhadrakali",
-      "Sahid Gate"
-    ]
-  },
-  {
-    "id": "matatirtha-yatayat-1",
-    "name": "Matatirtha Yatayat: Matatirtha Temple – Sahidgate",
-    "category": "valley",
-    "operators": [
-      "Matatirtha Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "matatirtha-temple",
-      "matatirtha-football-ground",
-      "sahari-swasthya-kendra",
-      "chandragiri-municipality-ward-no-5-office",
-      "nepal-telecom-balambu",
-      "gurjudhara",
-      "satungal",
-      "naikap",
-      "kalanki",
-      "soltimod",
-      "kalimati",
-      "teku",
-      "tripureshwor",
-      "sahid-gate",
-      "sundhara",
-      "rnac",
-      "ratnapark",
-      "tudikhel",
-      "bhrikutimandap",
-      "bhadrakali",
-      "sahid-gate"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Matatirtha Temple",
-      "Matatirtha Football Ground",
-      "Sahari Swasthya Kendra",
-      "Chandragiri Municipality Ward No 5 Office",
-      "Nepal Telecom Balambu",
-      "Gurjudhara",
-      "Satungal",
-      "Naikap",
-      "Kalanki",
-      "Soltimod",
-      "Kalimati",
-      "Teku",
-      "Tripureshwor",
-      "Sahid Gate",
-      "Sundhara",
-      "RNAC",
-      "Ratnapark",
-      "Tudikhel",
-      "Bhrikutimandap",
-      "Bhadrakali",
-      "Sahid Gate"
-    ]
-  },
-  {
-    "id": "riddhi-siddhi-yatayat-2",
-    "name": "Riddhi Siddhi Yatayat 2: Lakhur Chowk – RNAC",
-    "category": "valley",
-    "operators": [
-      "Riddhi Siddhi Yatayat"
-    ],
-    "vehicleTypes": [
-      "Bus"
-    ],
-    "stopIds": [
-      "lakhur-chowk",
-      "harisiddhi",
-      "siddhipur-height",
-      "thasikwa-falcha",
-      "buddha-pokhari",
-      "imadol-tempo-park",
-      "imadol-kamal-pokhari",
-      "mahalaxmi-municipality",
-      "imadol-kharibot",
-      "imadol-krishna-mandir",
-      "imadol-pipalbot",
-      "ratamakai-chowk",
-      "kist-hospital",
-      "gwarko",
-      "balkumari-kharibot",
-      "balkumari",
-      "koteshwor",
-      "tinkune",
-      "shantinagar",
-      "new-baneshwor",
-      "bijuli-bazar",
-      "maitighar",
-      "singha-durbar",
-      "bhrikutimandap",
-      "tudikhel",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Lakhur Chowk",
-      "Harisiddhi",
-      "Siddhipur Height",
-      "Thasikwa Falcha",
-      "Buddha Pokhari",
-      "Imadol Tempo Park",
-      "Imadol Kamal Pokhari",
-      "Mahalaxmi Municipality",
-      "Imadol Kharibot",
-      "Imadol Krishna Mandir",
-      "Imadol Pipalbot",
-      "Ratamakai Chowk",
-      "Kist Hospital",
-      "Gwarko",
-      "Balkumari Kharibot",
-      "Balkumari",
-      "Koteshwor",
-      "Tinkune",
-      "Shantinagar",
-      "New Baneshwor",
-      "Bijuli Bazar",
-      "Maitighar",
-      "Singha Durbar",
-      "Bhrikutimandap",
-      "Tudikhel",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "local-transport-1",
-    "name": "Local Transport: Tikathali Bus Stop – Lagankhel",
-    "category": "valley",
-    "vehicleTypes": [
-      "Local Transport"
-    ],
-    "stopIds": [
-      "tikathali-bus-stop",
-      "tikathali-tinkune",
-      "pawan-prakriti-school",
-      "ansari-medical",
-      "mahendra-aadarsha-school",
-      "manakamana-mandir",
-      "imadol-krishna-mandir",
-      "ratamakai-chowk",
-      "kist-hospital",
-      "gwarko-chowk",
-      "b-b-hospital",
-      "satdobato-swimming-pool",
-      "satdobato",
-      "lagankhel"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Tikathali Bus Stop",
-      "Tikathali Tinkune",
-      "Pawan Prakriti School",
-      "Ansari Medical",
-      "Mahendra Aadarsha School",
-      "Manakamana Mandir",
-      "Imadol Krishna Mandir",
-      "Ratamakai Chowk",
-      "Kist Hospital",
-      "Gwarko Chowk",
-      "B&B Hospital",
-      "Satdobato Swimming Pool",
-      "Satdobato",
-      "Lagankhel"
-    ]
-  },
-  {
-    "id": "safa-tempo-1",
-    "name": "Safa Tempo 1: Shital Height – RNAC",
-    "category": "valley",
-    "vehicleTypes": [
-      "Safa Tempo"
-    ],
-    "stopIds": [
-      "shital-height",
-      "shital-height-pharmacy",
-      "cozy-home-gate-imadol",
-      "imadol-tempo-park",
-      "imadol-kamal-pokhari",
-      "mahalaxmi-municipality",
-      "imadol-kharibot",
-      "imadol-krishna-mandir",
-      "imadol-pipalbot",
-      "ratamakai-chowk",
-      "kist-hospital",
-      "gwarko",
-      "shankhadar-marg",
-      "prayag-pokhari",
-      "kumari-pati",
-      "jawalakhel",
-      "pulchowk",
-      "harihar-bhawan",
-      "jawagal-chowk",
-      "kupandol",
-      "tripureshwor",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Shital Height",
-      "Shital Height Pharmacy",
-      "Cozy Home Gate Imadol",
-      "Imadol Tempo Park",
-      "Imadol Kamal Pokhari",
-      "Mahalaxmi Municipality",
-      "Imadol Kharibot",
-      "Imadol Krishna Mandir",
-      "Imadol Pipalbot",
-      "Ratamakai Chowk",
-      "Kist Hospital",
-      "Gwarko",
-      "Shankhadar Marg",
-      "Prayag Pokhari",
-      "Kumari Pati",
-      "Jawalakhel",
-      "Pulchowk",
-      "Harihar Bhawan",
-      "Jawagal Chowk",
-      "Kupandol",
-      "Tripureshwor",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "safa-tempo-2",
-    "name": "Safa Tempo 2: Kapan Tempo Stand – Sankhamul",
-    "category": "valley",
-    "vehicleTypes": [
-      "Safa Tempo"
-    ],
-    "stopIds": [
-      "kapan-tempo-stand",
-      "kapan-krishna-mandir",
-      "dhaulagiri-chowk",
-      "kharibot-chowk-kapan",
-      "fikal-chowk-kapan",
-      "tenzinf-chowk-kapan",
-      "bhrikuri-chowk-kapan",
-      "saraswati-marg-kapan",
-      "chabahil-tempo-stand",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "dwarika-hotel",
-      "battisputali",
-      "venus-hospital",
-      "eyeplex-mall",
-      "new-baneshwor",
-      "kriti-marg",
-      "godhuli-marg",
-      "sandar-chowk",
-      "sankhamul"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Kapan Tempo Stand",
-      "Kapan Krishna Mandir",
-      "Dhaulagiri Chowk",
-      "Kharibot Chowk Kapan",
-      "Fikal Chowk Kapan",
-      "Tenzinf Chowk Kapan",
-      "Bhrikuri Chowk Kapan",
-      "Saraswati Marg Kapan",
-      "Chabahil Tempo Stand",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Dwarika Hotel",
-      "Battisputali",
-      "Venus Hospital",
-      "Eyeplex Mall",
-      "New Baneshwor",
-      "Kriti Marg",
-      "Godhuli Marg",
-      "Sandar Chowk",
-      "Sankhamul"
-    ]
-  },
-  {
-    "id": "safa-tempo-3",
-    "name": "Safa Tempo 3: Sinamangal KMC – RNAC",
-    "category": "valley",
-    "vehicleTypes": [
-      "Safa Tempo"
-    ],
-    "stopIds": [
-      "sinamangal-kmc",
-      "tara-hall-chowk",
-      "bhimsencola",
-      "old-baneshwor",
-      "seto-pul",
-      "maitidevi-chowk",
-      "maitidevi-temple",
-      "ganeshwor-marg",
-      "charkhel",
-      "kamalpokhari",
-      "krishna-pauroti",
-      "putalisadak",
-      "kamaladi",
-      "jamal",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Sinamangal KMC",
-      "Tara Hall Chowk",
-      "Bhimsencola",
-      "Old Baneshwor",
-      "Seto Pul",
-      "Maitidevi Chowk",
-      "Maitidevi Temple",
-      "Ganeshwor Marg",
-      "Charkhel",
-      "Kamalpokhari",
-      "Krishna Pauroti",
-      "Putalisadak",
-      "Kamaladi",
-      "Jamal",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "safa-tempo-4",
-    "name": "Safa Tempo 4: Tinchuli Chowk – RNAC",
-    "category": "valley",
-    "vehicleTypes": [
-      "Safa Tempo"
-    ],
-    "stopIds": [
-      "tinchuli-chowk",
-      "ramsterdam-cafe",
-      "mahankal",
-      "chuchepati",
-      "chabahil",
-      "mitrapark",
-      "jay-bageshwori",
-      "dwarika-hotel",
-      "old-baneshwor",
-      "seto-pul",
-      "maitidevi-chowk",
-      "dillibazar",
-      "sankar-dev-campus",
-      "kathmandu-fun-park",
-      "tudikhel",
-      "bhrikutimandap",
-      "bhadrakali",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Tinchuli Chowk",
-      "Ramsterdam Cafe",
-      "Mahankal",
-      "Chuchepati",
-      "Chabahil",
-      "Mitrapark",
-      "Jay Bageshwori",
-      "Dwarika Hotel",
-      "Old Baneshwor",
-      "Seto Pul",
-      "Maitidevi Chowk",
-      "Dillibazar",
-      "Sankar Dev Campus",
-      "Kathmandu Fun Park",
-      "Tudikhel",
-      "Bhrikutimandap",
-      "Bhadrakali",
-      "RNAC"
-    ]
-  },
-  {
-    "id": "micro-1",
-    "name": "Micro: Kirtipur Nayabazar – RNAC",
-    "category": "valley",
-    "vehicleTypes": [
-      "Micro"
-    ],
-    "stopIds": [
-      "kirtipur-nayabazar",
-      "kirtipur-nayabazar-gate",
-      "university",
-      "tu-cricket-ground",
-      "tu-gate",
-      "kumari-club",
-      "balkhu",
-      "kuleshwor",
-      "kalimati",
-      "teku",
-      "tripureshwor",
-      "rnac"
-    ],
-    "bidirectional": true,
-    "stops": [
-      "Kirtipur Nayabazar",
-      "Kirtipur Nayabazar Gate",
-      "University",
-      "TU Cricket Ground",
-      "TU Gate",
-      "Kumari Club",
-      "Balkhu",
-      "Kuleshwor",
-      "Kalimati",
-      "Teku",
-      "Tripureshwor",
-      "RNAC"
-    ]
-  }
-]
+  "routes": [
+    {
+      "id": "sajha-yatayat-1",
+      "name": "Sajha Yatayat 1: Lagankhel – Gongabu Bus Park",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-pati",
+          "name": "Kumari Pati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lainchaur",
+          "name": "Lainchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lazimpat",
+          "name": "Lazimpat",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "panipokhari",
+          "name": "Panipokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "presidents-residence",
+          "name": "President's Residence",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teaching-hospital",
+          "name": "Teaching Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu",
+          "name": "Gongabu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-bus-park",
+          "name": "Gongabu Bus Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-2",
+      "name": "Sajha Yatayat 2: Lagankhel – Budhanilkantha",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-pati",
+          "name": "Kumari Pati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lainchaur",
+          "name": "Lainchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lazimpat",
+          "name": "Lazimpat",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "panipokhari",
+          "name": "Panipokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "presidents-residence",
+          "name": "President's Residence",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teaching-hospital",
+          "name": "Teaching Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gangalal-hospital",
+          "name": "Gangalal Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "neuro-hospital",
+          "name": "Neuro Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "golfutar",
+          "name": "Golfutar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "telecom-chowk",
+          "name": "Telecom Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "hattigauda",
+          "name": "Hattigauda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chapali",
+          "name": "Chapali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "deuba-chowk",
+          "name": "Deuba Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "budhanilkantha",
+          "name": "Budhanilkantha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-3",
+      "name": "Sajha Yatayat 3: Godawari – Ratnapark",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "godawari",
+          "name": "Godawari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "taukhel",
+          "name": "Taukhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "handegaun",
+          "name": "Handegaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "badegaun",
+          "name": "Badegaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harisiddhi",
+          "name": "Harisiddhi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "hattiban",
+          "name": "Hattiban",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "khumaltar",
+          "name": "Khumaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-pati",
+          "name": "Kumari Pati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratnapark",
+          "name": "Ratnapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-4",
+      "name": "Sajha Yatayat 4: Lamatar – Ratnapark",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "lamatar",
+          "name": "Lamatar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dungin",
+          "name": "Dungin",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lubhu",
+          "name": "Lubhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "school-chowk",
+          "name": "School Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sanagaun",
+          "name": "Sanagaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kamalpokhari",
+          "name": "Kamalpokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-krishna-mandir",
+          "name": "Imadol Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratamakai-chowk",
+          "name": "Ratamakai Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kist-hospital",
+          "name": "Kist Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lazimpat",
+          "name": "Lazimpat",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lainchaur",
+          "name": "Lainchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratnapark",
+          "name": "Ratnapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-5",
+      "name": "Sajha Yatayat 5: Thankot – Tribhuvan International Airport",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "thankot",
+          "name": "Thankot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-park",
+          "name": "Tribhuvan Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "checkpost",
+          "name": "Checkpost",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dui-adda",
+          "name": "Dui Adda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki-mandir",
+          "name": "Kalanki Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ravibhawan",
+          "name": "Ravibhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "soltimod",
+          "name": "Soltimod",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalimati",
+          "name": "Kalimati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tek",
+          "name": "Tek",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "vipreshwar",
+          "name": "Vipreshwar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "n-a-bh",
+          "name": "N.A.Bh",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratnapark",
+          "name": "Ratnapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "singha-durbar",
+          "name": "Singha Durbar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitighar",
+          "name": "Maitighar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bijuli-bazar",
+          "name": "Bijuli Bazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-baneshwar",
+          "name": "Naya Baneshwar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-6",
+      "name": "Sajha Yatayat 6: Thankot – Budhanilkantha",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "thankot",
+          "name": "Thankot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-park",
+          "name": "Tribhuvan Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "checkpost",
+          "name": "Checkpost",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gokarna-bus-park",
+          "name": "Gokarna Bus Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gangalal-hospital",
+          "name": "Gangalal Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "neuro-hospital",
+          "name": "Neuro Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "golfutar",
+          "name": "Golfutar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "hattigauda",
+          "name": "Hattigauda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "deuba-chowk",
+          "name": "Deuba Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "budhanilkantha",
+          "name": "Budhanilkantha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-7",
+      "name": "Sajha Yatayat 7: Lele – Jamal",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "lele",
+          "name": "Lele",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tikabhairav",
+          "name": "Tikabhairav",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "takhal",
+          "name": "Takhal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pyanggaun",
+          "name": "Pyanggaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thecho",
+          "name": "Thecho",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sunakothi",
+          "name": "Sunakothi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dholahiti",
+          "name": "Dholahiti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "khumaltar",
+          "name": "Khumaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chapagaun-dobato",
+          "name": "Chapagaun Dobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-pati",
+          "name": "Kumari Pati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "sajha-yatayat-8",
+      "name": "Sajha Yatayat 8: Bungamati – Jamal",
+      "category": "valley",
+      "operators": [
+        "Sajha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "bungamati",
+          "name": "Bungamati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhaisepati",
+          "name": "Bhaisepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "nakkhu",
+          "name": "Nakkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ekantakuna",
+          "name": "Ekantakuna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thapathali",
+          "name": "Thapathali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "singha-durbar",
+          "name": "Singha Durbar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhadrakali",
+          "name": "Bhadrakali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "mahanagar-yatayat-1",
+      "name": "Mahanagar Yatayat 1: Chandragiri – Dhulikhel Hospital",
+      "category": "valley",
+      "operators": [
+        "Mahanagar Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "chandragiri",
+          "name": "Chandragiri",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thankot-checkpost",
+          "name": "Thankot Checkpost",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gurjudhara",
+          "name": "Gurjudhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu-pul",
+          "name": "Balkhu Pul",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinthana",
+          "name": "Tinthana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungeadda",
+          "name": "Dhungeadda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jadibutti",
+          "name": "Jadibutti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lokanthali",
+          "name": "Lokanthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kausaltar",
+          "name": "Kausaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gatthaghar",
+          "name": "Gatthaghar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chardobato",
+          "name": "Chardobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thimi",
+          "name": "Thimi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "radhe-radhe",
+          "name": "Radhe Radhe",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sirjananagar",
+          "name": "Sirjananagar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sallaghari",
+          "name": "Sallaghari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "suryabinayak",
+          "name": "Suryabinayak",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "aadarsha",
+          "name": "Aadarsha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jagati",
+          "name": "Jagati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "milan-chowk",
+          "name": "Milan Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "palanse",
+          "name": "Palanse",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sanga",
+          "name": "Sanga",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "baisepati",
+          "name": "Baisepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "janagal",
+          "name": "Janagal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "25-kilo",
+          "name": "25 Kilo",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tindobato",
+          "name": "Tindobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banepa",
+          "name": "Banepa",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "28-kilo",
+          "name": "28 Kilo",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basghari",
+          "name": "Basghari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhulikhel",
+          "name": "Dhulikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhulikhel-hospital",
+          "name": "Dhulikhel Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "mahanagar-yatayat-2",
+      "name": "Mahanagar Yatayat 2: Kalanki Loop (via Balkhu)",
+      "category": "valley",
+      "operators": [
+        "Mahanagar Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "stops": [
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu",
+          "name": "Balkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ekantakuna",
+          "name": "Ekantakuna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kusunti",
+          "name": "Kusunti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thasikhel",
+          "name": "Thasikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmisthan",
+          "name": "Mahalaxmisthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bnb",
+          "name": "BNB",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "mahanagar-yatayat-2-via-bafal",
+      "name": "Mahanagar Yatayat 2: Kalanki Loop (via Bafal)",
+      "category": "valley",
+      "operators": [
+        "Mahanagar Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "stops": [
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bnb",
+          "name": "BNB",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmisthan",
+          "name": "Mahalaxmisthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thasikhel",
+          "name": "Thasikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kusunti",
+          "name": "Kusunti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ekantakuna",
+          "name": "Ekantakuna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu",
+          "name": "Balkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "budhanilkantha-yatayat-1",
+      "name": "Budhanilkantha Yatayat 1: Budhanilkantha Temple – Narayangopal Chowk",
+      "category": "valley",
+      "operators": [
+        "Budhanilkantha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "budhanilkantha-temple",
+          "name": "Budhanilkantha Temple",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "deuba-chowk",
+          "name": "Deuba Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chapali",
+          "name": "Chapali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "hattigauda",
+          "name": "Hattigauda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "telecom-chowk-special-chowk",
+          "name": "Telecom Chowk/Special Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "golfutar",
+          "name": "Golfutar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "neuro-hospital",
+          "name": "Neuro Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gangalal",
+          "name": "Gangalal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bnb",
+          "name": "BNB",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmisthan",
+          "name": "Mahalaxmisthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thasikhel",
+          "name": "Thasikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kusunti",
+          "name": "Kusunti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ekantakuna",
+          "name": "Ekantakuna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu",
+          "name": "Balkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "budhanilkantha-yatayat-2",
+      "name": "Budhanilkantha Yatayat 2: Budhanilkantha Temple – NAC",
+      "category": "valley",
+      "operators": [
+        "Budhanilkantha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "budhanilkantha-temple",
+          "name": "Budhanilkantha Temple",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "deuba-chowk",
+          "name": "Deuba Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chapali",
+          "name": "Chapali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "hattigauda",
+          "name": "Hattigauda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "telecom-chowk-special-chowk",
+          "name": "Telecom Chowk/Special Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "golfutar",
+          "name": "Golfutar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "neuro-hospital",
+          "name": "Neuro Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gangalal",
+          "name": "Gangalal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teaching-hospital",
+          "name": "Teaching Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "presidents-residence",
+          "name": "President's Residence",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "panipokhari",
+          "name": "Panipokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lazimpat",
+          "name": "Lazimpat",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lainchaur",
+          "name": "Lainchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "riddhi-siddhi-yatayat-1",
+      "name": "Riddhi Siddhi Yatayat 1: Godamchaur – RNAC",
+      "category": "valley",
+      "operators": [
+        "Riddhi Siddhi Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "godamchaur",
+          "name": "Godamchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "om-gaurishankhar-mandir",
+          "name": "Om Gaurishankhar Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "baunachaur-bus-stop",
+          "name": "Baunachaur Bus Stop",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "baghkate-dill",
+          "name": "Baghkate Dill",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sangachok",
+          "name": "Sangachok",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "damaltar",
+          "name": "Damaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shree-ganesh-mandir",
+          "name": "Shree Ganesh Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "riddhi-siddhi-bus-park",
+          "name": "Riddhi Siddhi Bus Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lakhur-chowk",
+          "name": "Lakhur Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sanagaun",
+          "name": "Sanagaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmi",
+          "name": "Mahalaxmi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shanti-pokhari",
+          "name": "Shanti Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sanagaun",
+          "name": "Sanagaun",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-tempo-park",
+          "name": "Imadol Tempo Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kamal-pokhari",
+          "name": "Imadol Kamal Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kharibot",
+          "name": "Imadol Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-krishna-mandir",
+          "name": "Imadol Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratamakai-chowk",
+          "name": "Ratamakai Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ashok-stupa",
+          "name": "Ashok Stupa",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shantinagar",
+          "name": "Shantinagar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "min-bhawan",
+          "name": "Min Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "new-baneshwor",
+          "name": "New Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "alfa-beta",
+          "name": "Alfa Beta",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bijuli-bazar",
+          "name": "Bijuli Bazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "babarmahal",
+          "name": "Babarmahal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitighar",
+          "name": "Maitighar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhadrakali",
+          "name": "Bhadrakali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahid-gate",
+          "name": "Sahid Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "subhakamana-yatayat-1",
+      "name": "Subhakamana Yatayat: Biruwa – Swayambhu",
+      "category": "valley",
+      "operators": [
+        "Subhakamana Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "biruwa",
+          "name": "Biruwa",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "biruwa-bus-station",
+          "name": "Biruwa Bus Station",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "anantalingeshwor",
+          "name": "Anantalingeshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mishra-stop",
+          "name": "Mishra Stop",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhaleko-pipalbot",
+          "name": "Dhaleko Pipalbot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chardobato-bus-stop",
+          "name": "Chardobato Bus Stop",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sirutar",
+          "name": "Sirutar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "milan-chowk",
+          "name": "Milan Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ikudol",
+          "name": "Ikudol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkot",
+          "name": "Balkot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bagmati-yatayat",
+          "name": "Bagmati Yatayat",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkot-chowk",
+          "name": "Balkot Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkot",
+          "name": "Balkot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "red-cross-chowk",
+          "name": "Red Cross Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kausaltar",
+          "name": "Kausaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lokanthali",
+          "name": "Lokanthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jadibutti",
+          "name": "Jadibutti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shantinagar",
+          "name": "Shantinagar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "min-bhawan",
+          "name": "Min Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "new-baneshwor",
+          "name": "New Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "alfa-beta",
+          "name": "Alfa Beta",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bijuli-bazar",
+          "name": "Bijuli Bazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "babarmahal",
+          "name": "Babarmahal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thapathali",
+          "name": "Thapathali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teku",
+          "name": "Teku",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalimati",
+          "name": "Kalimati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "soltimod",
+          "name": "Soltimod",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki-mandir",
+          "name": "Kalanki Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "syuchatar",
+          "name": "Syuchatar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "soaltee-dobato-chowk",
+          "name": "Soaltee Dobato Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "pach-pokhari-yatayat-1",
+      "name": "Pach Pokhari Yatayat: Gurjudhara – Danchi (Dachhi)",
+      "category": "valley",
+      "operators": [
+        "Pach Pokhari Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "gurjudhara",
+          "name": "Gurjudhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu-pul",
+          "name": "Balkhu Pul",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinthana",
+          "name": "Tinthana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungeadda",
+          "name": "Dhungeadda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chuchepati",
+          "name": "Chuchepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "boudha",
+          "name": "Boudha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tusal",
+          "name": "Tusal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jorpati",
+          "name": "Jorpati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayantar",
+          "name": "Narayantar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gokarneshwor",
+          "name": "Gokarneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "nayapati",
+          "name": "Nayapati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mulpani",
+          "name": "Mulpani",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thali",
+          "name": "Thali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "danchi-dachhi",
+          "name": "Danchi (Dachhi)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "gokarneshwor-yatayat-1",
+      "name": "Gokarneshwor Yatayat: Makalbari – Chabahil",
+      "category": "valley",
+      "operators": [
+        "Gokarneshwor Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "makalbari",
+          "name": "Makalbari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gokarneshwor",
+          "name": "Gokarneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayantar",
+          "name": "Narayantar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jorpati",
+          "name": "Jorpati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tusal",
+          "name": "Tusal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "boudha",
+          "name": "Boudha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chuchepati",
+          "name": "Chuchepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bnb",
+          "name": "BNB",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmisthan",
+          "name": "Mahalaxmisthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thasikhel",
+          "name": "Thasikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kusunti",
+          "name": "Kusunti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ekantakuna",
+          "name": "Ekantakuna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu",
+          "name": "Balkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bafal",
+          "name": "Bafal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sitapaila",
+          "name": "Sitapaila",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "swayambhu",
+          "name": "Swayambhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thulo-bharyang",
+          "name": "Thulo Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sano-bharyang",
+          "name": "Sano Bharyang",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungedhara",
+          "name": "Dhungedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banasthali",
+          "name": "Banasthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "mayur-yatayat-1",
+      "name": "Mayur Yatayat: Balaju – Dhulikhel",
+      "category": "valley",
+      "operators": [
+        "Mayur Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "balaju",
+          "name": "Balaju",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "machhapokhari",
+          "name": "Machhapokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naya-buspark",
+          "name": "Naya Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu-chowk",
+          "name": "Gongabu Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "talim-kendra",
+          "name": "Talim Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara-chauki",
+          "name": "Basundhara Chauki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basundhara",
+          "name": "Basundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "narayan-gopal-chowk",
+          "name": "Narayan Gopal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chappal-karkhana",
+          "name": "Chappal Karkhana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhumbarahi",
+          "name": "Dhumbarahi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sukedhara",
+          "name": "Sukedhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gopi-krishna",
+          "name": "Gopi Krishna",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gausala",
+          "name": "Gausala",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pingalasthan",
+          "name": "Pingalasthan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tilganga-hospital",
+          "name": "Tilganga Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jadibutti",
+          "name": "Jadibutti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lokanthali",
+          "name": "Lokanthali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kausaltar",
+          "name": "Kausaltar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gatthaghar",
+          "name": "Gatthaghar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chardobato",
+          "name": "Chardobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thimi",
+          "name": "Thimi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "radhe-radhe",
+          "name": "Radhe Radhe",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sirjananagar",
+          "name": "Sirjananagar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sallaghari",
+          "name": "Sallaghari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "suryabinayak",
+          "name": "Suryabinayak",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "aadarsha",
+          "name": "Aadarsha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jagati",
+          "name": "Jagati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "milan-chowk",
+          "name": "Milan Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "palanse",
+          "name": "Palanse",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sanga",
+          "name": "Sanga",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "baisepati",
+          "name": "Baisepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "janagal",
+          "name": "Janagal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "25-kilo",
+          "name": "25 Kilo",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tindobato",
+          "name": "Tindobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "banepa",
+          "name": "Banepa",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "28-kilo",
+          "name": "28 Kilo",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "basghari",
+          "name": "Basghari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhulikhel",
+          "name": "Dhulikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "digo-sarwajanik-yatayat-1",
+      "name": "Digo Sarwajanik Yatayat: New Buspark – Airport",
+      "category": "valley",
+      "operators": [
+        "Digo Sarwajanik Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "new-buspark",
+          "name": "New Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gongabu",
+          "name": "Gongabu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "samakhusi",
+          "name": "Samakhusi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "golkopakha",
+          "name": "Golkopakha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lainchaur",
+          "name": "Lainchaur",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kamalpokhari",
+          "name": "Kamalpokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gyaneshwor",
+          "name": "Gyaneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitidevi",
+          "name": "Maitidevi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "old-buspark",
+          "name": "Old Buspark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sinamangal",
+          "name": "Sinamangal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-international-airport",
+          "name": "Tribhuvan International Airport (Airport, TIA)",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "chandragiri-yatayat-1",
+      "name": "Chandragiri Yatayat: Nagdhunda Checkpost – Sahidgate",
+      "category": "valley",
+      "operators": [
+        "Chandragiri Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "nagdhunda-checkpost",
+          "name": "Nagdhunda Checkpost",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "nagdhunga",
+          "name": "Nagdhunga",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thankot-chowk",
+          "name": "Thankot Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tribhuvan-park",
+          "name": "Tribhuvan Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thankot-checkpost",
+          "name": "Thankot Checkpost",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gurjudhara",
+          "name": "Gurjudhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinthana",
+          "name": "Tinthana",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhungeadda",
+          "name": "Dhungeadda",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "soltimod",
+          "name": "Soltimod",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalimati",
+          "name": "Kalimati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teku",
+          "name": "Teku",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahid-gate",
+          "name": "Sahid Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sundhara",
+          "name": "Sundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratnapark",
+          "name": "Ratnapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tudikhel",
+          "name": "Tudikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhrikutimandap",
+          "name": "Bhrikutimandap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhadrakali",
+          "name": "Bhadrakali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahid-gate",
+          "name": "Sahid Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "matatirtha-yatayat-1",
+      "name": "Matatirtha Yatayat: Matatirtha Temple – Sahidgate",
+      "category": "valley",
+      "operators": [
+        "Matatirtha Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "matatirtha-temple",
+          "name": "Matatirtha Temple",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "matatirtha-football-ground",
+          "name": "Matatirtha Football Ground",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahari-swasthya-kendra",
+          "name": "Sahari Swasthya Kendra",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chandragiri-municipality-ward-no-5-office",
+          "name": "Chandragiri Municipality Ward No 5 Office",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "nepal-telecom-balambu",
+          "name": "Nepal Telecom Balambu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gurjudhara",
+          "name": "Gurjudhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satungal",
+          "name": "Satungal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "naikap",
+          "name": "Naikap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalanki",
+          "name": "Kalanki",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "soltimod",
+          "name": "Soltimod",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalimati",
+          "name": "Kalimati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teku",
+          "name": "Teku",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahid-gate",
+          "name": "Sahid Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sundhara",
+          "name": "Sundhara",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratnapark",
+          "name": "Ratnapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tudikhel",
+          "name": "Tudikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhrikutimandap",
+          "name": "Bhrikutimandap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhadrakali",
+          "name": "Bhadrakali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sahid-gate",
+          "name": "Sahid Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "riddhi-siddhi-yatayat-2",
+      "name": "Riddhi Siddhi Yatayat 2: Lakhur Chowk – RNAC",
+      "category": "valley",
+      "operators": [
+        "Riddhi Siddhi Yatayat"
+      ],
+      "vehicleTypes": [
+        "Bus"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "lakhur-chowk",
+          "name": "Lakhur Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harisiddhi",
+          "name": "Harisiddhi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "siddhipur-height",
+          "name": "Siddhipur Height",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "thasikwa-falcha",
+          "name": "Thasikwa Falcha",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "buddha-pokhari",
+          "name": "Buddha Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-tempo-park",
+          "name": "Imadol Tempo Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kamal-pokhari",
+          "name": "Imadol Kamal Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmi-municipality",
+          "name": "Mahalaxmi Municipality",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kharibot",
+          "name": "Imadol Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-krishna-mandir",
+          "name": "Imadol Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-pipalbot",
+          "name": "Imadol Pipalbot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratamakai-chowk",
+          "name": "Ratamakai Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kist-hospital",
+          "name": "Kist Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari-kharibot",
+          "name": "Balkumari Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkumari",
+          "name": "Balkumari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "koteshwor",
+          "name": "Koteshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tinkune",
+          "name": "Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shantinagar",
+          "name": "Shantinagar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "new-baneshwor",
+          "name": "New Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bijuli-bazar",
+          "name": "Bijuli Bazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitighar",
+          "name": "Maitighar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "singha-durbar",
+          "name": "Singha Durbar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhrikutimandap",
+          "name": "Bhrikutimandap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tudikhel",
+          "name": "Tudikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "local-transport-1",
+      "name": "Local Transport: Tikathali Bus Stop – Lagankhel",
+      "category": "valley",
+      "vehicleTypes": [
+        "Local Transport"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "tikathali-bus-stop",
+          "name": "Tikathali Bus Stop",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tikathali-tinkune",
+          "name": "Tikathali Tinkune",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pawan-prakriti-school",
+          "name": "Pawan Prakriti School",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ansari-medical",
+          "name": "Ansari Medical",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahendra-aadarsha-school",
+          "name": "Mahendra Aadarsha School",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "manakamana-mandir",
+          "name": "Manakamana Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-krishna-mandir",
+          "name": "Imadol Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratamakai-chowk",
+          "name": "Ratamakai Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kist-hospital",
+          "name": "Kist Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko-chowk",
+          "name": "Gwarko Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "b-b-hospital",
+          "name": "B&B Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato-swimming-pool",
+          "name": "Satdobato Swimming Pool",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "satdobato",
+          "name": "Satdobato",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "lagankhel",
+          "name": "Lagankhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "safa-tempo-1",
+      "name": "Safa Tempo 1: Shital Height – RNAC",
+      "category": "valley",
+      "vehicleTypes": [
+        "Safa Tempo"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "shital-height",
+          "name": "Shital Height",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shital-height-pharmacy",
+          "name": "Shital Height Pharmacy",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "cozy-home-gate-imadol",
+          "name": "Cozy Home Gate Imadol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-tempo-park",
+          "name": "Imadol Tempo Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kamal-pokhari",
+          "name": "Imadol Kamal Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahalaxmi-municipality",
+          "name": "Mahalaxmi Municipality",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-kharibot",
+          "name": "Imadol Kharibot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-krishna-mandir",
+          "name": "Imadol Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "imadol-pipalbot",
+          "name": "Imadol Pipalbot",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ratamakai-chowk",
+          "name": "Ratamakai Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kist-hospital",
+          "name": "Kist Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "gwarko",
+          "name": "Gwarko",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "shankhadar-marg",
+          "name": "Shankhadar Marg",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "prayag-pokhari",
+          "name": "Prayag Pokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-pati",
+          "name": "Kumari Pati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawalakhel",
+          "name": "Jawalakhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "pulchowk",
+          "name": "Pulchowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "harihar-bhawan",
+          "name": "Harihar Bhawan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jawagal-chowk",
+          "name": "Jawagal Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kupandol",
+          "name": "Kupandol",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "safa-tempo-2",
+      "name": "Safa Tempo 2: Kapan Tempo Stand – Sankhamul",
+      "category": "valley",
+      "vehicleTypes": [
+        "Safa Tempo"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "kapan-tempo-stand",
+          "name": "Kapan Tempo Stand",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kapan-krishna-mandir",
+          "name": "Kapan Krishna Mandir",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dhaulagiri-chowk",
+          "name": "Dhaulagiri Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kharibot-chowk-kapan",
+          "name": "Kharibot Chowk Kapan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "fikal-chowk-kapan",
+          "name": "Fikal Chowk Kapan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tenzinf-chowk-kapan",
+          "name": "Tenzinf Chowk Kapan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhrikuri-chowk-kapan",
+          "name": "Bhrikuri Chowk Kapan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "saraswati-marg-kapan",
+          "name": "Saraswati Marg Kapan",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil-tempo-stand",
+          "name": "Chabahil Tempo Stand",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dwarika-hotel",
+          "name": "Dwarika Hotel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "battisputali",
+          "name": "Battisputali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "venus-hospital",
+          "name": "Venus Hospital",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "eyeplex-mall",
+          "name": "Eyeplex Mall",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "new-baneshwor",
+          "name": "New Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kriti-marg",
+          "name": "Kriti Marg",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "godhuli-marg",
+          "name": "Godhuli Marg",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sandar-chowk",
+          "name": "Sandar Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sankhamul",
+          "name": "Sankhamul",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "safa-tempo-3",
+      "name": "Safa Tempo 3: Sinamangal KMC – RNAC",
+      "category": "valley",
+      "vehicleTypes": [
+        "Safa Tempo"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "sinamangal-kmc",
+          "name": "Sinamangal KMC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tara-hall-chowk",
+          "name": "Tara Hall Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhimsencola",
+          "name": "Bhimsencola",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "old-baneshwor",
+          "name": "Old Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "seto-pul",
+          "name": "Seto Pul",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitidevi-chowk",
+          "name": "Maitidevi Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitidevi-temple",
+          "name": "Maitidevi Temple",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ganeshwor-marg",
+          "name": "Ganeshwor Marg",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "charkhel",
+          "name": "Charkhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kamalpokhari",
+          "name": "Kamalpokhari",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "krishna-pauroti",
+          "name": "Krishna Pauroti",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "putalisadak",
+          "name": "Putalisadak",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kamaladi",
+          "name": "Kamaladi",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jamal",
+          "name": "Jamal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "safa-tempo-4",
+      "name": "Safa Tempo 4: Tinchuli Chowk – RNAC",
+      "category": "valley",
+      "vehicleTypes": [
+        "Safa Tempo"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "tinchuli-chowk",
+          "name": "Tinchuli Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "ramsterdam-cafe",
+          "name": "Ramsterdam Cafe",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mahankal",
+          "name": "Mahankal",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chuchepati",
+          "name": "Chuchepati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "chabahil",
+          "name": "Chabahil",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "mitrapark",
+          "name": "Mitrapark",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "jay-bageshwori",
+          "name": "Jay Bageshwori",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dwarika-hotel",
+          "name": "Dwarika Hotel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "old-baneshwor",
+          "name": "Old Baneshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "seto-pul",
+          "name": "Seto Pul",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "maitidevi-chowk",
+          "name": "Maitidevi Chowk",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "dillibazar",
+          "name": "Dillibazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "sankar-dev-campus",
+          "name": "Sankar Dev Campus",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kathmandu-fun-park",
+          "name": "Kathmandu Fun Park",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tudikhel",
+          "name": "Tudikhel",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhrikutimandap",
+          "name": "Bhrikutimandap",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "bhadrakali",
+          "name": "Bhadrakali",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    },
+    {
+      "id": "micro-1",
+      "name": "Micro: Kirtipur Nayabazar – RNAC",
+      "category": "valley",
+      "vehicleTypes": [
+        "Micro"
+      ],
+      "bidirectional": true,
+      "stops": [
+        {
+          "id": "kirtipur-nayabazar",
+          "name": "Kirtipur Nayabazar",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kirtipur-nayabazar-gate",
+          "name": "Kirtipur Nayabazar Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "university",
+          "name": "University",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tu-cricket-ground",
+          "name": "TU Cricket Ground",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tu-gate",
+          "name": "TU Gate",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kumari-club",
+          "name": "Kumari Club",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "balkhu",
+          "name": "Balkhu",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kuleshwor",
+          "name": "Kuleshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "kalimati",
+          "name": "Kalimati",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "teku",
+          "name": "Teku",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "tripureshwor",
+          "name": "Tripureshwor",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "id": "rnac",
+          "name": "RNAC",
+          "aliases": [],
+          "latitude": null,
+          "longitude": null
+        }
+      ],
+      "fareRangeNpr": null,
+      "operatingHours": null,
+      "serviceStatus": "unverified",
+      "lastVerifiedAt": null,
+      "sourceName": "RouteKhoji",
+      "sourceUrl": "https://routes.nepalwide.org/valley/"
+    }
+  ]
+}
